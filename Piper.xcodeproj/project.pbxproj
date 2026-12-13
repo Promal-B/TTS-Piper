@@ -1,0 +1,2411 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05FAF2D162A5CB14C0820A88 /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50EFBC7D82AFE224C801544F /* String.swift */; };
+		065D93A8FC76B294907DEBC6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 526F1FF2626FE6C5603E6ED9 /* Assets.xcassets */; };
+		0B74046BEEC63066CB2A1AA6 /* AudioResamplerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B0F766A78E05AB698DA8A56 /* AudioResamplerTests.swift */; };
+		0B9BE4296F14AA213C507731 /* Voice+Installed.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13533BDCC29B7AE01593053 /* Voice+Installed.swift */; };
+		0CD8BE343743A9A3DE65C54F /* OpenJTalkDataManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7489608B0C0C80D2ADAC267E /* OpenJTalkDataManagerTests.swift */; };
+		0CF0DB886520010F360C151C /* libsonic.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 058485448DDA93BAD81FC3BC /* libsonic.framework */; };
+		103C12CEBDCCB92415F78544 /* OpenJTalkManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550139BC8C9FE0029A15C2B5 /* OpenJTalkManifest.swift */; };
+		16055081386E9E256CFB3C50 /* espeak-ng_data.bundle in Resources */ = {isa = PBXBuildFile; fileRef = DD1DF6A4ED75F4AB0D4DB963 /* espeak-ng_data.bundle */; };
+		1715AA628087253FCD5BAFB9 /* VoiceHostModelRefreshTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1145A59E10FD775A94A40541 /* VoiceHostModelRefreshTests.swift */; };
+		1B810C4F18738A72CDA46E09 /* PiperTTSAudioUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B51328FD0F5D87904E71B4E1 /* PiperTTSAudioUnit.swift */; };
+		1BDC919C9BC469B96AA39312 /* ModelInfoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBBC459C6C80AB71F97C467A /* ModelInfoTests.swift */; };
+		1C044BFDCA46FCBBEBF442C0 /* Array.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FB7687F523532C704253DA /* Array.swift */; };
+		214A22867D86673FFC9E63E7 /* RenderBufferDrainPrimingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF0358F5790E96042EC537A /* RenderBufferDrainPrimingTests.swift */; };
+		261703B950DF18D4D4198BD4 /* PiperMessageChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 609FC98FB57529CDEEA695F7 /* PiperMessageChannel.swift */; };
+		26FBA409FFB03F25926E4287 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE80E8A77CFE02026127E038 /* Language.swift */; };
+		283C6D389A0710BC7B409DC5 /* piper_objc.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BDA2E66A77C1DDA665ADCCBE /* piper_objc.framework */; };
+		294ECDF88E403B460196D0FD /* FileBacked.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35FF63DCF72D01E36AB2CD9 /* FileBacked.swift */; };
+		295F2B158B9F61733A97C9F1 /* ApplicationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F15C9FDD89E07CAE842D69E /* ApplicationDelegate.swift */; };
+		3795208586BF2A2F72163678 /* OpenJTalkDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908C7404890C965762A9F37D /* OpenJTalkDataManager.swift */; };
+		37C7212C540509B139653E63 /* RenderPullWaiterRegressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AB2657FEAEE38CA8D2A6C0B /* RenderPullWaiterRegressionTests.swift */; };
+		3963DDA91E84F9D9A0DB530E /* ImportVoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE93606C199EE6B6BFCA4854 /* ImportVoiceView.swift */; };
+		3B7E51045FCEB7B09AA1D8E0 /* SnapshotHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24EDDC1D9C904723AAFBAF1B /* SnapshotHelper.swift */; };
+		3CD2530A37284E8301EB17FB /* TrainingData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D02A5018B3EC62041A8C360 /* TrainingData.swift */; };
+		3EE19307A33337529F8DA8BD /* FIleConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29C47167B3E7330E59F12C15 /* FIleConstants.swift */; };
+		3F65E60C19B8A4413569A918 /* VoiceLicensesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F124E05793A1C87C98EFBE /* VoiceLicensesViewModel.swift */; };
+		414FF70149442AD9C5E2D774 /* VoiceConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A319492F4F4D494E53369EF /* VoiceConfig.swift */; };
+		48AF97B7068FED8E3541CBDC /* VoiceItemViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CDDCFFA280D7F1351A27CE3 /* VoiceItemViewModel.swift */; };
+		48DD630111B88C6E73AEEA16 /* SpeechSynthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA68ABC06CBC0DAA0E895AE9 /* SpeechSynthesizer.swift */; };
+		4D23E3112C66123FBD2AD4B0 /* ModelInfoSpeakerIdTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1342525AEC8A6500D230EE62 /* ModelInfoSpeakerIdTests.swift */; };
+		4E74B173C6B09E926E5D5043 /* FileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DC001BE55809279749D8A4 /* FileManager.swift */; };
+		4EDE98667FE506890B106FA1 /* FileManagerModelPathsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C58BB5D84E683AF140F31FAD /* FileManagerModelPathsTests.swift */; };
+		50D029F9328C2C5B8125F294 /* AVAudioFormat+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CF2219D09284982E1288E8C /* AVAudioFormat+Utils.swift */; };
+		545B749D725C975F585EFE2B /* VoiceLoaderDownloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3990191E2922E527BB9F193 /* VoiceLoaderDownloads.swift */; };
+		56C4E15282D526E9E8BE1AED /* PiperAppUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD7FE13D2F761C45A7491E08 /* PiperAppUtils.framework */; };
+		5945B55A73EC7C95CECAF421 /* PiperAppUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD7FE13D2F761C45A7491E08 /* PiperAppUtils.framework */; };
+		595A49583A8E0006218D0BF5 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E6DBB8760944106BC253FA4E /* Localizable.xcstrings */; };
+		5A2270590B5B608933B4F064 /* RenderBufferDrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7AA2FFE96F09F8781B2859F /* RenderBufferDrain.swift */; };
+		5D5C7EFED14581BD80ED8C3E /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0E2FF4E2016B442BDFF17FA /* ScreenshotTests.swift */; };
+		5E684C2073386B996669A8AE /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEE77C35BEBAA8086E6DE2A0 /* SettingsView.swift */; };
+		5F611017C49D5E35707D783C /* VoiceRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5F7934F7A17F615A5B391C /* VoiceRowView.swift */; };
+		60460B56C5B3AD11787C67F7 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2604EBA4D8C8C7042C14E8E0 /* Accelerate.framework */; };
+		6291BF4F40A07014E17BBA2D /* piper_utils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2191C4613918ED751D7712D7 /* piper_utils.framework */; };
+		62F8999E68546A44AF288EA4 /* VoiceDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27595CE026DE5B66D3888FA0 /* VoiceDecodingTests.swift */; };
+		637396F1C622ACEAF78E4421 /* Bundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2098145E2D7CC461EA8F60 /* Bundle.swift */; };
+		66D068D6044337F2F9C609F0 /* VoiceItemHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 826F8D03CFD104D7097DB9BE /* VoiceItemHostModel.swift */; };
+		69AEAD60A5CDDB7B72D42FBC /* ZIPFoundation_ZIPFoundation.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 127B501FDDAE050C24EBCB85 /* ZIPFoundation_ZIPFoundation.bundle */; };
+		6C08A4549D0EB5D8552C2393 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FBA6A10F665B172A8AA45BC /* MainView.swift */; };
+		6C19F674E10F33D4DAAB0549 /* VoiceUpdateCheckerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC87322012BE58348614DE7 /* VoiceUpdateCheckerTests.swift */; };
+		6E56BF0CCF65C982906EA4F7 /* FloatRingBufferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 456F140837467F1FF08B4740 /* FloatRingBufferTests.swift */; };
+		6F2AC076677625767867AA8A /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C63F204DF2323F44289A9E33 /* SettingsViewModel.swift */; };
+		730973AA3C32216927DA017E /* VoiceUpdateCheckerStreamingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F5F0830FC2BFE4BCAA4B60 /* VoiceUpdateCheckerStreamingTests.swift */; };
+		74C58DFE1A41D04AAA945750 /* RequestGenerationGateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65818446462C5F1A312105D1 /* RequestGenerationGateTests.swift */; };
+		7911156580ACFA436BB0EC33 /* AboutLibView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EF92D5297A7D01570CB305C /* AboutLibView.swift */; };
+		79BEBFF57E77E47503EB32A9 /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFD6989016CF6DBD20851CF /* String.swift */; };
+		7DFDCBE2149B735E2E03EEBF /* AUAudioUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70660D2172F05BF102FCAC6D /* AUAudioUnit.swift */; };
+		7E65D5D9482904E35E627851 /* RenderBufferDrainPrimingLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F1902372C62C22E7351AA6 /* RenderBufferDrainPrimingLifecycleTests.swift */; };
+		7F5E38ECD36093E51F40D156 /* VoiceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519F16D7B192DB1DFCE08E92 /* VoiceViewModel.swift */; };
+		7F60FE7D170943536FC7F284 /* StreamingVoices.swift in Sources */ = {isa = PBXBuildFile; fileRef = A026DA573965F3C82843B9BF /* StreamingVoices.swift */; };
+		80F4FF8C742B720FB9A0CAC2 /* PiperTTS.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EA4E74297077BD16013EE1F1 /* PiperTTS.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		88C61CFC9AC88FF1C05DF4D3 /* SystemVoiceVisibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C334A8A80145F3902F3EAD8 /* SystemVoiceVisibilityTests.swift */; };
+		895B281E06E1338963BC8557 /* RenderPullWaiter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2540315BFD924B6E5783B3D /* RenderPullWaiter.swift */; };
+		897130A3C1D7C7679E5CCC41 /* CircularProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8699309FBF875E8205E6DB3 /* CircularProgressView.swift */; };
+		8AC9F280D8BAC794E0352EB1 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2604EBA4D8C8C7042C14E8E0 /* Accelerate.framework */; };
+		8BBBABD5905DF8EBA1C557A3 /* ZIPFoundation_ZIPFoundation.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 127B501FDDAE050C24EBCB85 /* ZIPFoundation_ZIPFoundation.bundle */; };
+		8D1AA6806B19B2BC7C152F2C /* SettingsHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C58FF4C6D9D6D281D2F29AE2 /* SettingsHostModel.swift */; };
+		907ADB5F2DC848C4F5FDAB8D /* piper.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0F7E4A2FAE1523A3981DC799 /* piper.framework */; };
+		90FD7857BE94EF6714FB312A /* PiperManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E091EDAD97886074EF20F9F /* PiperManager.swift */; };
+		9249BECA55AB411D23EBF109 /* VoiceUpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39F7AD07189812EC08F0ACB4 /* VoiceUpdateChecker.swift */; };
+		93C7E73071EDBEAAF4B0A4A1 /* AudioUnitFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2C69C05CB94D216B543DC8 /* AudioUnitFactory.swift */; };
+		944059B7D5BF57D7C1F6BA11 /* ImportVoiceHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07568A093646E6240B2666D /* ImportVoiceHostModel.swift */; };
+		9874F793EE191626789DFBF0 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794A48CFBEE7E62675E338F3 /* Logger.swift */; };
+		9986BCACFF99AF84A56052A0 /* G2PWDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CDAB23B99F5B9FE59032D57 /* G2PWDataManager.swift */; };
+		9A474B48A495C7C54FC9BDD6 /* AudioUnitIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52E056E70CBB8D67018C920 /* AudioUnitIntegrationTests.swift */; };
+		9BBBF8BC95F02DFF7435F2E2 /* AVSpeechSynthesisProviderVoice+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C347B4BB6162865502D110F /* AVSpeechSynthesisProviderVoice+Utils.swift */; };
+		9C1D907F6FC884BBEFC3300A /* LongUtteranceBufferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CA9D4AC10116B9FBA122067 /* LongUtteranceBufferTests.swift */; };
+		9C68408C78478DB918B8FAF6 /* DemoTextTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D4673377DA2BC45C41A9DB /* DemoTextTests.swift */; };
+		9D047476D106A1B9F5BDF3CE /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B010A52FA1E9877A797317C0 /* HelpView.swift */; };
+		9D3979537A246DD18D807C7E /* MainHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786F9A273CCC0471FF440774 /* MainHostModel.swift */; };
+		9E1E84EF07335BF17D294E2B /* InstalledOnlyVoicesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E75DCE94F4C01551911BBC5A /* InstalledOnlyVoicesTests.swift */; };
+		9EA0F5E42B50DD441E99A7E2 /* ModelInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424AAE50F40E67F7150AF5F6 /* ModelInfoView.swift */; };
+		A17110A55588D6037C8DF1FF /* OpenJTalkFunctionalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B70412BC727105233A31B74 /* OpenJTalkFunctionalTests.swift */; };
+		A3F87B0B6CA984E2DCA7620F /* data.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F6D144667E5857F18DD05D4C /* data.framework */; };
+		A4C2260CA37F3D65F11847C3 /* RequestGenerationGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2598A019441C8C296147214 /* RequestGenerationGate.swift */; };
+		A57DB48672FA203E03DBCCC5 /* AlignmentMarkerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD1B78D338986C2156D9BBB1 /* AlignmentMarkerTests.swift */; };
+		A64562475B9380F0A2E5B71D /* ImportVoiceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 996DA863AB5530B1E22C4739 /* ImportVoiceViewModel.swift */; };
+		A6CBE5A5483EF5CD46AA6586 /* VoiceItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074A6A1CC3A5E7BEDD8C2C4C /* VoiceItemView.swift */; };
+		A84828928C124A0768035837 /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DB8D366C16EDE303B64A6A5 /* libc++.tbd */; };
+		A94629DFF9F1473D5B8DB18B /* VoiceLicensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2576ECCD9AB9B73E11794D /* VoiceLicensesView.swift */; };
+		A9E9C6FB1DEC5C4C46272DB2 /* RenderPullWaiterGapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B6716A388B2BB1ECB404F14 /* RenderPullWaiterGapTests.swift */; };
+		AAB4FCCE78B9DFB5C1291588 /* PiperTTSLogic.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CCC82502D4BC5882D192B754 /* PiperTTSLogic.framework */; };
+		ADFFA32E5C6D8D65EF01B6EA /* PiperAudioUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C193B1C2EC52D09C72BB4E /* PiperAudioUnit.swift */; };
+		B0A1EB7A8C4076555981395C /* VoiceFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBCA3AC71383F73D517ABF6B /* VoiceFile.swift */; };
+		B15B51A49CDB67366FEE2CB4 /* openjtalk.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE344C9FAB366388D54CDF9D /* openjtalk.framework */; };
+		B1EF1DDE5FB26766DF38955C /* Audio.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D8CB476B07E4809F533241 /* Audio.swift */; };
+		B276C6658DD2C4177601E5DE /* AudioResampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF5E1D1A9B7B6369DFC8A9D /* AudioResampler.swift */; };
+		B5A9BECD26832F94624C36B5 /* ModelFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = A058466099BF644348783308 /* ModelFormat.swift */; };
+		B6154CBB162A8F176142C630 /* TuistBundle+Piper.swift in Sources */ = {isa = PBXBuildFile; fileRef = D868247BAA381692A60CE3FF /* TuistBundle+Piper.swift */; };
+		B88830EBD683CCCD8C80517B /* VoiceLicensesHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6DFEBDE1C202A8C27AB38CB /* VoiceLicensesHostModel.swift */; };
+		B94C759839EBCB0BF3B0A017 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E318FA8A2390360F6B16699 /* Constants.swift */; };
+		BAA3712C6C3631CDDC8B9ABF /* AVSpeechSynthesisProviderRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96703A99B6AC2BBCE4343117 /* AVSpeechSynthesisProviderRequest.swift */; };
+		BBC49326718C6C47CBA2C957 /* VoiceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0B9B6A873B565C6B5D083D /* VoiceLoader.swift */; };
+		BDCB942400FE43300774B621 /* CenteredContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B770EC8EF98BCF75E76FEE /* CenteredContent.swift */; };
+		BE3DE5D5772527DF48C89A39 /* FileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F842A01145194455A81244FD /* FileManager.swift */; };
+		C3AF9713ACFCCA891D72F125 /* FloatRingBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09C4074A20AE4F80E3C38B66 /* FloatRingBuffer.swift */; };
+		C46DB89F8E4D287CF4D69069 /* Voice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CA0C6345386984046CAE4BE /* Voice.swift */; };
+		C8BA0F5F2DF0CA169C1E8F24 /* TuistAssets+Piper.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBB8277F8614F346CE93BB7F /* TuistAssets+Piper.swift */; };
+		C95D7D0A7F5B0E642A8E008D /* RenderPullWaiterTestHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 421BC356EB90A8A705CC439B /* RenderPullWaiterTestHelpers.swift */; };
+		CC517AE89683B0766AD82C6F /* MessageChannelKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D13B7E9E9014493B681910 /* MessageChannelKeys.swift */; };
+		CE57C65DE5DB7B699AE30426 /* espeak-ng_data.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = DD1DF6A4ED75F4AB0D4DB963 /* espeak-ng_data.bundle */; };
+		CE6ABF321F8D4B8E31FC523C /* FileManagerModelPathsSplitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A5837FAAFD25F29B732726B /* FileManagerModelPathsSplitTests.swift */; };
+		CE88E1AC394296448295907B /* ConstantsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF61357C555A1BBFE63CBC27 /* ConstantsTests.swift */; };
+		D381AA84D55E4F820ADACCBC /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB97E4EA8D00013EC2218368 /* MainViewModel.swift */; };
+		D533AEDF6D9F7038D5C847A0 /* StreamingVoicesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B3AEE3C91AFD9A5C61811C /* StreamingVoicesTests.swift */; };
+		D59694D0D95A1AB2106ED525 /* onnxruntime.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D706691059969DE8CC160CF2 /* onnxruntime.xcframework */; };
+		DA25F31A942EBACCE3EE2E5F /* PiperManagerPlaybackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF1A8334DA9A49E4C447B36 /* PiperManagerPlaybackTests.swift */; };
+		DACD5E0D39CA1FFA9A186549 /* ModelChangeDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A22AFB60F5F745964ABA94 /* ModelChangeDelegate.swift */; };
+		DDC9E7C7FB8343075BD80539 /* ZIPFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0EABA81698DE7144DA38031E /* ZIPFoundation.framework */; };
+		DF2AADD202D71262A0573A6B /* ZIPFoundation_ZIPFoundation.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 127B501FDDAE050C24EBCB85 /* ZIPFoundation_ZIPFoundation.bundle */; };
+		DF604B029E5FA5F5556574BD /* DemoText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2432EB77563695D7DBC69075 /* DemoText.swift */; };
+		DFC44340EF54D200B8637678 /* libucd.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5A954D7275FB86BEFE143072 /* libucd.framework */; };
+		E052B1B0BD75E57264EB59F2 /* LanguageAudioTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1DB6E4C1AE29E7E37A49EEF /* LanguageAudioTests.swift */; };
+		E21507700A4F6F76F4B43277 /* VoiceFileTransferable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2332AEC70F47060636738FFA /* VoiceFileTransferable.swift */; };
+		E2B0209AF271C66AE4D6BE60 /* RenderPullWaiterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 758F9E731FB104911C0397F4 /* RenderPullWaiterTests.swift */; };
+		E50109A6F3881E6D2CE3BD77 /* LanguageVoicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 506E53E84D180FAACD210E40 /* LanguageVoicesView.swift */; };
+		E7B39B8BE82EF12175330985 /* VoiceHostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAD665EDF7E2F7C35B0311D7 /* VoiceHostModel.swift */; };
+		EA1C04893609C2CDD9EE6304 /* PiperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59A722101EE452E1714F5648 /* PiperApp.swift */; };
+		EFEF1595360642966F60172D /* VoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28D2A43AE21B84B08003132E /* VoiceView.swift */; };
+		F0AEE6F9B4C3487E2EB7A792 /* SystemVoiceVisibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 644FFF4A4553A967FE36909F /* SystemVoiceVisibility.swift */; };
+		F483B1187FC1DABDA3077470 /* ZIPFoundation_ZIPFoundation.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 127B501FDDAE050C24EBCB85 /* ZIPFoundation_ZIPFoundation.bundle */; };
+		F5426EFF7C235E23EE42A2DE /* LoggerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA020C0DD0701EA343D03ECE /* LoggerTests.swift */; };
+		F587F4CF3370F3579E4E7F68 /* ModelInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58757227512031FE9F716F7 /* ModelInfo.swift */; };
+		F68322D10365686B0A37B082 /* RenderBufferDrainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CD5315534697F569C12714F /* RenderBufferDrainTests.swift */; };
+		F6DC750E292CFB5F1D68C25D /* G2PW.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0D18CAF67E7F762623965DCE /* G2PW.xcassets */; };
+		F7E4D04C5831A365D0AD6DAF /* AppManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743A735AAB9E6C4245AC1CDB /* AppManager.swift */; };
+		F841F2747B1421BEEC9CFC2E /* libespeak_ng.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B09CA1C4750CFBDD0BDE52C2 /* libespeak_ng.framework */; };
+		F97D1A558591AFC83F63A01B /* PiperColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B97B8A4A3F0E173915F67114 /* PiperColor.swift */; };
+		FA3FC2666395870063F0AB14 /* InfoViewRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1F1E7BF209F687639F304D /* InfoViewRow.swift */; };
+		FB436F2411F97A835576509A /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2604EBA4D8C8C7042C14E8E0 /* Accelerate.framework */; };
+		FD0AD88B6D48E4A4C6F91BFF /* PiperTTSLogic.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CCC82502D4BC5882D192B754 /* PiperTTSLogic.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		20D1E9584A9B981214446231 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9E5863C317AB45E5613269DB;
+			remoteInfo = PiperTTSLogic;
+		};
+		30D3E1EC0D8B1ACDCADE0307 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 920A33CA464BED712B0AE3E8;
+			remoteInfo = Piper;
+		};
+		65337B70DA786A8B7CFBC2C5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 920A33CA464BED712B0AE3E8;
+			remoteInfo = Piper;
+		};
+		96383E55DD095F242C3C45C8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 717B21AEDA3368479C03F7BB;
+			remoteInfo = PiperAppUtils;
+		};
+		9894BD54F99A35B92DD5F6B4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 717B21AEDA3368479C03F7BB;
+			remoteInfo = PiperAppUtils;
+		};
+		D586738BDE32E789679F052A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 970C39FEFF64D14CD8A33E0F;
+			remoteInfo = PiperTTS;
+		};
+		F4EE0C42B65EAA0D4E64B1EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9E5863C317AB45E5613269DB;
+			remoteInfo = PiperTTSLogic;
+		};
+		F60F49EBB78B97D6703B1116 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E186930C0965334FBEA16365 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 717B21AEDA3368479C03F7BB;
+			remoteInfo = PiperAppUtils;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0736F8D6DC335AF99D62228C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		164F1B646BEF98305D6826C6 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1968DE659FE587B9426516FA /* Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstSubfolderSpec = 16;
+			files = (
+				F483B1187FC1DABDA3077470 /* ZIPFoundation_ZIPFoundation.bundle in Dependencies */,
+			);
+			name = Dependencies;
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		5194C3ADB8D4B8D3075B0C7A /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55076FF3D02758855B99DF3A /* Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstSubfolderSpec = 16;
+			files = (
+				DF2AADD202D71262A0573A6B /* ZIPFoundation_ZIPFoundation.bundle in Dependencies */,
+			);
+			name = Dependencies;
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		9A804A03CF797AF2EB70CC8D /* Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstSubfolderSpec = 16;
+			files = (
+				CE57C65DE5DB7B699AE30426 /* espeak-ng_data.bundle in Dependencies */,
+			);
+			name = Dependencies;
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		9C8EA34868A4EF7477590736 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE6F234A499C86BF1A90D35C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstSubfolderSpec = 13;
+			files = (
+				80F4FF8C742B720FB9A0CAC2 /* PiperTTS.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D541D74EA371195789634D9A /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF42367C9AAC201184B1B4B5 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		058485448DDA93BAD81FC3BC /* libsonic.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = libsonic.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		074A6A1CC3A5E7BEDD8C2C4C /* VoiceItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceItemView.swift; sourceTree = "<group>"; };
+		09C4074A20AE4F80E3C38B66 /* FloatRingBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatRingBuffer.swift; sourceTree = "<group>"; };
+		09D4673377DA2BC45C41A9DB /* DemoTextTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoTextTests.swift; sourceTree = "<group>"; };
+		0CDDCFFA280D7F1351A27CE3 /* VoiceItemViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceItemViewModel.swift; sourceTree = "<group>"; };
+		0D18CAF67E7F762623965DCE /* G2PW.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = G2PW.xcassets; sourceTree = "<group>"; };
+		0EABA81698DE7144DA38031E /* ZIPFoundation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ZIPFoundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0F7E4A2FAE1523A3981DC799 /* piper.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = piper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1145A59E10FD775A94A40541 /* VoiceHostModelRefreshTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceHostModelRefreshTests.swift; sourceTree = "<group>"; };
+		127B501FDDAE050C24EBCB85 /* ZIPFoundation_ZIPFoundation.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZIPFoundation_ZIPFoundation.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		1342525AEC8A6500D230EE62 /* ModelInfoSpeakerIdTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelInfoSpeakerIdTests.swift; sourceTree = "<group>"; };
+		18DC001BE55809279749D8A4 /* FileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManager.swift; sourceTree = "<group>"; };
+		1A2098145E2D7CC461EA8F60 /* Bundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bundle.swift; sourceTree = "<group>"; };
+		1B6716A388B2BB1ECB404F14 /* RenderPullWaiterGapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPullWaiterGapTests.swift; sourceTree = "<group>"; };
+		1CA0C6345386984046CAE4BE /* Voice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Voice.swift; sourceTree = "<group>"; };
+		2191C4613918ED751D7712D7 /* piper_utils.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = piper_utils.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2332AEC70F47060636738FFA /* VoiceFileTransferable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceFileTransferable.swift; sourceTree = "<group>"; };
+		2432EB77563695D7DBC69075 /* DemoText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoText.swift; sourceTree = "<group>"; };
+		24EDDC1D9C904723AAFBAF1B /* SnapshotHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotHelper.swift; sourceTree = "<group>"; };
+		2604EBA4D8C8C7042C14E8E0 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Accelerate.framework; sourceTree = DEVELOPER_DIR; };
+		27595CE026DE5B66D3888FA0 /* VoiceDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDecodingTests.swift; sourceTree = "<group>"; };
+		27B3AEE3C91AFD9A5C61811C /* StreamingVoicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingVoicesTests.swift; sourceTree = "<group>"; };
+		28D2A43AE21B84B08003132E /* VoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceView.swift; sourceTree = "<group>"; };
+		29C47167B3E7330E59F12C15 /* FIleConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FIleConstants.swift; sourceTree = "<group>"; };
+		2CDAB23B99F5B9FE59032D57 /* G2PWDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = G2PWDataManager.swift; sourceTree = "<group>"; };
+		2EF92D5297A7D01570CB305C /* AboutLibView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutLibView.swift; sourceTree = "<group>"; };
+		3429D4234640E18CDF307A27 /* PiperTTSLogic-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "PiperTTSLogic-Info.plist"; sourceTree = "<group>"; };
+		39F7AD07189812EC08F0ACB4 /* VoiceUpdateChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceUpdateChecker.swift; sourceTree = "<group>"; };
+		3A319492F4F4D494E53369EF /* VoiceConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceConfig.swift; sourceTree = "<group>"; };
+		3B70412BC727105233A31B74 /* OpenJTalkFunctionalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenJTalkFunctionalTests.swift; sourceTree = "<group>"; };
+		3CA9D4AC10116B9FBA122067 /* LongUtteranceBufferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LongUtteranceBufferTests.swift; sourceTree = "<group>"; };
+		3CD5315534697F569C12714F /* RenderBufferDrainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderBufferDrainTests.swift; sourceTree = "<group>"; };
+		3D02A5018B3EC62041A8C360 /* TrainingData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingData.swift; sourceTree = "<group>"; };
+		3F1F1E7BF209F687639F304D /* InfoViewRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewRow.swift; sourceTree = "<group>"; };
+		41A637E502539E8A9C913FF2 /* Screenshots.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Screenshots.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		421BC356EB90A8A705CC439B /* RenderPullWaiterTestHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPullWaiterTestHelpers.swift; sourceTree = "<group>"; };
+		424AAE50F40E67F7150AF5F6 /* ModelInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelInfoView.swift; sourceTree = "<group>"; };
+		456F140837467F1FF08B4740 /* FloatRingBufferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatRingBufferTests.swift; sourceTree = "<group>"; };
+		4792A61E9474AC6270B2F461 /* PiperAppUtils-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "PiperAppUtils-Info.plist"; sourceTree = "<group>"; };
+		4C347B4BB6162865502D110F /* AVSpeechSynthesisProviderVoice+Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AVSpeechSynthesisProviderVoice+Utils.swift"; sourceTree = "<group>"; };
+		4F0DC69AC8FCD6302489AFAB /* app_release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app_release.xcconfig; sourceTree = "<group>"; };
+		4F15C9FDD89E07CAE842D69E /* ApplicationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationDelegate.swift; sourceTree = "<group>"; };
+		4F2576ECCD9AB9B73E11794D /* VoiceLicensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceLicensesView.swift; sourceTree = "<group>"; };
+		4FBA6A10F665B172A8AA45BC /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		506E53E84D180FAACD210E40 /* LanguageVoicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageVoicesView.swift; sourceTree = "<group>"; };
+		50EFBC7D82AFE224C801544F /* String.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String.swift; sourceTree = "<group>"; };
+		519F16D7B192DB1DFCE08E92 /* VoiceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceViewModel.swift; sourceTree = "<group>"; };
+		526F1FF2626FE6C5603E6ED9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		53F6B3A911A7E4430E183579 /* PiperTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "PiperTests-Info.plist"; sourceTree = "<group>"; };
+		550139BC8C9FE0029A15C2B5 /* OpenJTalkManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenJTalkManifest.swift; sourceTree = "<group>"; };
+		55F1902372C62C22E7351AA6 /* RenderBufferDrainPrimingLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderBufferDrainPrimingLifecycleTests.swift; sourceTree = "<group>"; };
+		568F4FA10DD0BCCD83BA681C /* app_debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app_debug.xcconfig; sourceTree = "<group>"; };
+		56FB7687F523532C704253DA /* Array.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Array.swift; sourceTree = "<group>"; };
+		57C2B32622190D9C4E9724D0 /* extension_debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = extension_debug.xcconfig; sourceTree = "<group>"; };
+		58F5F0830FC2BFE4BCAA4B60 /* VoiceUpdateCheckerStreamingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceUpdateCheckerStreamingTests.swift; sourceTree = "<group>"; };
+		59A722101EE452E1714F5648 /* PiperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperApp.swift; sourceTree = "<group>"; };
+		5A954D7275FB86BEFE143072 /* libucd.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = libucd.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5AFD6989016CF6DBD20851CF /* String.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String.swift; sourceTree = "<group>"; };
+		5D5F7934F7A17F615A5B391C /* VoiceRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRowView.swift; sourceTree = "<group>"; };
+		5EF1A8334DA9A49E4C447B36 /* PiperManagerPlaybackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperManagerPlaybackTests.swift; sourceTree = "<group>"; };
+		5FF0358F5790E96042EC537A /* RenderBufferDrainPrimingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderBufferDrainPrimingTests.swift; sourceTree = "<group>"; };
+		609FC98FB57529CDEEA695F7 /* PiperMessageChannel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperMessageChannel.swift; sourceTree = "<group>"; };
+		61A42BA19C868E8158950B10 /* Piper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Piper.entitlements; sourceTree = "<group>"; };
+		644FFF4A4553A967FE36909F /* SystemVoiceVisibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVoiceVisibility.swift; sourceTree = "<group>"; };
+		6532BD0B17AF0485ECF7AADF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		65818446462C5F1A312105D1 /* RequestGenerationGateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestGenerationGateTests.swift; sourceTree = "<group>"; };
+		6AB2657FEAEE38CA8D2A6C0B /* RenderPullWaiterRegressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPullWaiterRegressionTests.swift; sourceTree = "<group>"; };
+		6B0F766A78E05AB698DA8A56 /* AudioResamplerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioResamplerTests.swift; sourceTree = "<group>"; };
+		6C334A8A80145F3902F3EAD8 /* SystemVoiceVisibilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVoiceVisibilityTests.swift; sourceTree = "<group>"; };
+		70660D2172F05BF102FCAC6D /* AUAudioUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AUAudioUnit.swift; sourceTree = "<group>"; };
+		743A735AAB9E6C4245AC1CDB /* AppManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppManager.swift; sourceTree = "<group>"; };
+		7489608B0C0C80D2ADAC267E /* OpenJTalkDataManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenJTalkDataManagerTests.swift; sourceTree = "<group>"; };
+		74E36A409EFC22E90DD7845B /* Piper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Piper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		758F9E731FB104911C0397F4 /* RenderPullWaiterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPullWaiterTests.swift; sourceTree = "<group>"; };
+		76C193B1C2EC52D09C72BB4E /* PiperAudioUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperAudioUnit.swift; sourceTree = "<group>"; };
+		786F9A273CCC0471FF440774 /* MainHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainHostModel.swift; sourceTree = "<group>"; };
+		794A48CFBEE7E62675E338F3 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		7CC87322012BE58348614DE7 /* VoiceUpdateCheckerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceUpdateCheckerTests.swift; sourceTree = "<group>"; };
+		7CF2219D09284982E1288E8C /* AVAudioFormat+Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AVAudioFormat+Utils.swift"; sourceTree = "<group>"; };
+		826F8D03CFD104D7097DB9BE /* VoiceItemHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceItemHostModel.swift; sourceTree = "<group>"; };
+		8A5837FAAFD25F29B732726B /* FileManagerModelPathsSplitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManagerModelPathsSplitTests.swift; sourceTree = "<group>"; };
+		8DB8D366C16EDE303B64A6A5 /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/lib/libc++.tbd"; sourceTree = DEVELOPER_DIR; };
+		8E318FA8A2390360F6B16699 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		908C7404890C965762A9F37D /* OpenJTalkDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenJTalkDataManager.swift; sourceTree = "<group>"; };
+		94D13B7E9E9014493B681910 /* MessageChannelKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageChannelKeys.swift; sourceTree = "<group>"; };
+		96703A99B6AC2BBCE4343117 /* AVSpeechSynthesisProviderRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVSpeechSynthesisProviderRequest.swift; sourceTree = "<group>"; };
+		996DA863AB5530B1E22C4739 /* ImportVoiceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportVoiceViewModel.swift; sourceTree = "<group>"; };
+		99B44742C439CFBF57EC19F3 /* extension_release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = extension_release.xcconfig; sourceTree = "<group>"; };
+		9E091EDAD97886074EF20F9F /* PiperManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperManager.swift; sourceTree = "<group>"; };
+		A026DA573965F3C82843B9BF /* StreamingVoices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingVoices.swift; sourceTree = "<group>"; };
+		A058466099BF644348783308 /* ModelFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelFormat.swift; sourceTree = "<group>"; };
+		A0A22AFB60F5F745964ABA94 /* ModelChangeDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelChangeDelegate.swift; sourceTree = "<group>"; };
+		A3990191E2922E527BB9F193 /* VoiceLoaderDownloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceLoaderDownloads.swift; sourceTree = "<group>"; };
+		A3F124E05793A1C87C98EFBE /* VoiceLicensesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceLicensesViewModel.swift; sourceTree = "<group>"; };
+		A73E816D09B102382B11DD19 /* utils_debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = utils_debug.xcconfig; sourceTree = "<group>"; };
+		A9B770EC8EF98BCF75E76FEE /* CenteredContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CenteredContent.swift; sourceTree = "<group>"; };
+		AA68ABC06CBC0DAA0E895AE9 /* SpeechSynthesizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechSynthesizer.swift; sourceTree = "<group>"; };
+		AA79450824FFC00308798B28 /* utils_release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = utils_release.xcconfig; sourceTree = "<group>"; };
+		AC2C69C05CB94D216B543DC8 /* AudioUnitFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioUnitFactory.swift; sourceTree = "<group>"; };
+		B010A52FA1E9877A797317C0 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		B07568A093646E6240B2666D /* ImportVoiceHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportVoiceHostModel.swift; sourceTree = "<group>"; };
+		B09CA1C4750CFBDD0BDE52C2 /* libespeak_ng.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = libespeak_ng.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0E2FF4E2016B442BDFF17FA /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		B19D30D1EBE02066778B9C5D /* PiperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PiperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B51328FD0F5D87904E71B4E1 /* PiperTTSAudioUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperTTSAudioUnit.swift; sourceTree = "<group>"; };
+		B58757227512031FE9F716F7 /* ModelInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelInfo.swift; sourceTree = "<group>"; };
+		B6DFEBDE1C202A8C27AB38CB /* VoiceLicensesHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceLicensesHostModel.swift; sourceTree = "<group>"; };
+		B97B8A4A3F0E173915F67114 /* PiperColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiperColor.swift; sourceTree = "<group>"; };
+		BAD665EDF7E2F7C35B0311D7 /* VoiceHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceHostModel.swift; sourceTree = "<group>"; };
+		BDA2E66A77C1DDA665ADCCBE /* piper_objc.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = piper_objc.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0AB3D31E4E39A49B1747093 /* Screenshots-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Screenshots-Info.plist"; sourceTree = "<group>"; };
+		C4D8CB476B07E4809F533241 /* Audio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audio.swift; sourceTree = "<group>"; };
+		C58BB5D84E683AF140F31FAD /* FileManagerModelPathsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManagerModelPathsTests.swift; sourceTree = "<group>"; };
+		C58FF4C6D9D6D281D2F29AE2 /* SettingsHostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsHostModel.swift; sourceTree = "<group>"; };
+		C63F204DF2323F44289A9E33 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		C9A994A175A38C318129DBC2 /* SwiftLint */ = {isa = PBXFileReference; lastKnownFileType = folder; path = SwiftLint; sourceTree = "<group>"; };
+		CA020C0DD0701EA343D03ECE /* LoggerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggerTests.swift; sourceTree = "<group>"; };
+		CCC82502D4BC5882D192B754 /* PiperTTSLogic.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = PiperTTSLogic.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDDC3BF76A63ED4F6A47F6C7 /* PiperTTS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PiperTTS.entitlements; sourceTree = "<group>"; };
+		CE344C9FAB366388D54CDF9D /* openjtalk.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = openjtalk.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF0B9B6A873B565C6B5D083D /* VoiceLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceLoader.swift; sourceTree = "<group>"; };
+		CFC2EEACDC432FE1341BFE6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D1DB6E4C1AE29E7E37A49EEF /* LanguageAudioTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageAudioTests.swift; sourceTree = "<group>"; };
+		D2540315BFD924B6E5783B3D /* RenderPullWaiter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPullWaiter.swift; sourceTree = "<group>"; };
+		D52E056E70CBB8D67018C920 /* AudioUnitIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioUnitIntegrationTests.swift; sourceTree = "<group>"; };
+		D706691059969DE8CC160CF2 /* onnxruntime.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = onnxruntime.xcframework; path = "/Users/gakkmedia/Desktop/Projects/piper-app-apple/.build/artifacts/piper1-gpl-spm/onnxruntime/onnxruntime.xcframework"; sourceTree = "<absolute>"; };
+		D7AA2FFE96F09F8781B2859F /* RenderBufferDrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderBufferDrain.swift; sourceTree = "<group>"; };
+		D868247BAA381692A60CE3FF /* TuistBundle+Piper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+Piper.swift"; sourceTree = "<group>"; };
+		DAF5E1D1A9B7B6369DFC8A9D /* AudioResampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioResampler.swift; sourceTree = "<group>"; };
+		DB97E4EA8D00013EC2218368 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		DD1DF6A4ED75F4AB0D4DB963 /* espeak-ng_data.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "espeak-ng_data.bundle"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF61357C555A1BBFE63CBC27 /* ConstantsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstantsTests.swift; sourceTree = "<group>"; };
+		E13533BDCC29B7AE01593053 /* Voice+Installed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Voice+Installed.swift"; sourceTree = "<group>"; };
+		E35FF63DCF72D01E36AB2CD9 /* FileBacked.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileBacked.swift; sourceTree = "<group>"; };
+		E6DBB8760944106BC253FA4E /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		E75DCE94F4C01551911BBC5A /* InstalledOnlyVoicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstalledOnlyVoicesTests.swift; sourceTree = "<group>"; };
+		EA4E74297077BD16013EE1F1 /* PiperTTS.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PiperTTS.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBB8277F8614F346CE93BB7F /* TuistAssets+Piper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistAssets+Piper.swift"; sourceTree = "<group>"; };
+		EBBC459C6C80AB71F97C467A /* ModelInfoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelInfoTests.swift; sourceTree = "<group>"; };
+		EE80E8A77CFE02026127E038 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
+		EE93606C199EE6B6BFCA4854 /* ImportVoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportVoiceView.swift; sourceTree = "<group>"; };
+		F2598A019441C8C296147214 /* RequestGenerationGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestGenerationGate.swift; sourceTree = "<group>"; };
+		F6D144667E5857F18DD05D4C /* data.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = data.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F842A01145194455A81244FD /* FileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManager.swift; sourceTree = "<group>"; };
+		F8699309FBF875E8205E6DB3 /* CircularProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularProgressView.swift; sourceTree = "<group>"; };
+		FBCA3AC71383F73D517ABF6B /* VoiceFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceFile.swift; sourceTree = "<group>"; };
+		FD1B78D338986C2156D9BBB1 /* AlignmentMarkerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlignmentMarkerTests.swift; sourceTree = "<group>"; };
+		FD7FE13D2F761C45A7491E08 /* PiperAppUtils.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = PiperAppUtils.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEE77C35BEBAA8086E6DE2A0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		64D9597E7B082FE0A14BBE4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5945B55A73EC7C95CECAF421 /* PiperAppUtils.framework in Frameworks */,
+				DDC9E7C7FB8343075BD80539 /* ZIPFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8635ED1077BC9B926A315569 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB4FFEC5C7BED89A92CB6055 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB436F2411F97A835576509A /* Accelerate.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C65B842AF0DE70B14BA3F43A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60460B56C5B3AD11787C67F7 /* Accelerate.framework in Frameworks */,
+				FD0AD88B6D48E4A4C6F91BFF /* PiperTTSLogic.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCD48A33769618D3E3174367 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AC9F280D8BAC794E0352EB1 /* Accelerate.framework in Frameworks */,
+				A84828928C124A0768035837 /* libc++.tbd in Frameworks */,
+				56C4E15282D526E9E8BE1AED /* PiperAppUtils.framework in Frameworks */,
+				AAB4FCCE78B9DFB5C1291588 /* PiperTTSLogic.framework in Frameworks */,
+				A3F87B0B6CA984E2DCA7620F /* data.framework in Frameworks */,
+				F841F2747B1421BEEC9CFC2E /* libespeak_ng.framework in Frameworks */,
+				0CF0DB886520010F360C151C /* libsonic.framework in Frameworks */,
+				DFC44340EF54D200B8637678 /* libucd.framework in Frameworks */,
+				B15B51A49CDB67366FEE2CB4 /* openjtalk.framework in Frameworks */,
+				907ADB5F2DC848C4F5FDAB8D /* piper.framework in Frameworks */,
+				283C6D389A0710BC7B409DC5 /* piper_objc.framework in Frameworks */,
+				6291BF4F40A07014E17BBA2D /* piper_utils.framework in Frameworks */,
+				D59694D0D95A1AB2106ED525 /* onnxruntime.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5B4CE14D2F95706B2AD1C12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		053C7127E38E83640BB3BF8D /* API */ = {
+			isa = PBXGroup;
+			children = (
+				C4D8CB476B07E4809F533241 /* Audio.swift */,
+				EE80E8A77CFE02026127E038 /* Language.swift */,
+				94D13B7E9E9014493B681910 /* MessageChannelKeys.swift */,
+				B58757227512031FE9F716F7 /* ModelInfo.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		062AF5ECCDC100F783E44D58 /* fastlane */ = {
+			isa = PBXGroup;
+			children = (
+				24EDDC1D9C904723AAFBAF1B /* SnapshotHelper.swift */,
+			);
+			path = fastlane;
+			sourceTree = "<group>";
+		};
+		0700F9C442AC31B6002240A9 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				35A0B225580F8450AA173D64 /* App */,
+				7DCBC03027DB526ABAEBE743 /* Flows */,
+				891C20889207372BCB5F3C61 /* Managers */,
+				ED423C1AEE6D68D48AEC1F38 /* Utils */,
+				3D5B7D99071325D3995F8804 /* VoiceLoading */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1CBBB905951EB6AF78DA8E82 /* Linting */ = {
+			isa = PBXGroup;
+			children = (
+				C9A994A175A38C318129DBC2 /* SwiftLint */,
+			);
+			path = Linting;
+			sourceTree = "<group>";
+		};
+		1CFEC08A73604C6D6BE504D1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2604EBA4D8C8C7042C14E8E0 /* Accelerate.framework */,
+				8DB8D366C16EDE303B64A6A5 /* libc++.tbd */,
+				D706691059969DE8CC160CF2 /* onnxruntime.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2EBB7B697C8BA55BC2A045C4 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				3BE96C22127FE42F9BDE2432 /* Derived */,
+				062AF5ECCDC100F783E44D58 /* fastlane */,
+				A5811DE8696DEA1E42CDE52B /* PiperApp */,
+				6810751B2B20A656235E31BF /* PiperAppUtils */,
+				64D9A22D68F588F8E567A46D /* PiperTests */,
+				A6CCDCCDB9CFAA6E44837AAA /* PiperTTS */,
+				E0C258A591BDA1917BD843DD /* PiperTTSLogic */,
+				63F29B80BF386CCB3826C80D /* Screenshots */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		33FDAC06FE14134A4F248ADA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				EBB8277F8614F346CE93BB7F /* TuistAssets+Piper.swift */,
+				D868247BAA381692A60CE3FF /* TuistBundle+Piper.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		35A0B225580F8450AA173D64 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4F15C9FDD89E07CAE842D69E /* ApplicationDelegate.swift */,
+				743A735AAB9E6C4245AC1CDB /* AppManager.swift */,
+				59A722101EE452E1714F5648 /* PiperApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		35E8B6585DC26CF1C803DD89 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				E6DBB8760944106BC253FA4E /* Localizable.xcstrings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		3654CFE1E4E8E73939BED97C /* FileManager */ = {
+			isa = PBXGroup;
+			children = (
+				E35FF63DCF72D01E36AB2CD9 /* FileBacked.swift */,
+				29C47167B3E7330E59F12C15 /* FIleConstants.swift */,
+				F842A01145194455A81244FD /* FileManager.swift */,
+			);
+			path = FileManager;
+			sourceTree = "<group>";
+		};
+		3BE96C22127FE42F9BDE2432 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				D9DDDCD2D83A56C6232143DD /* Entitlements */,
+				4F914061D9A190DF0A98B3A2 /* InfoPlists */,
+				33FDAC06FE14134A4F248ADA /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		3D5B7D99071325D3995F8804 /* VoiceLoading */ = {
+			isa = PBXGroup;
+			children = (
+				6CA9ADD62F8E16AFB167F8EB /* Models */,
+				CF0B9B6A873B565C6B5D083D /* VoiceLoader.swift */,
+				A3990191E2922E527BB9F193 /* VoiceLoaderDownloads.swift */,
+				39F7AD07189812EC08F0ACB4 /* VoiceUpdateChecker.swift */,
+			);
+			path = VoiceLoading;
+			sourceTree = "<group>";
+		};
+		3E654507EAF2758EE1D6C9CA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				C58FF4C6D9D6D281D2F29AE2 /* SettingsHostModel.swift */,
+				FEE77C35BEBAA8086E6DE2A0 /* SettingsView.swift */,
+				C63F204DF2323F44289A9E33 /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		408C58DCE6D3A374C459B5F3 /* BuildScripts */ = {
+			isa = PBXGroup;
+			children = (
+				6CCC1E358463CED7D55A6CEA /* Configs */,
+				1CBBB905951EB6AF78DA8E82 /* Linting */,
+			);
+			path = BuildScripts;
+			sourceTree = "<group>";
+		};
+		40A7A4975056750DC8F36674 = {
+			isa = PBXGroup;
+			children = (
+				C88548B7B4FC9082EB20ACC3 /* Products */,
+				2EBB7B697C8BA55BC2A045C4 /* Project */,
+				1CFEC08A73604C6D6BE504D1 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		4483D3A6993D1A704A01AD0F /* AudioUnit */ = {
+			isa = PBXGroup;
+			children = (
+				609FC98FB57529CDEEA695F7 /* PiperMessageChannel.swift */,
+				B51328FD0F5D87904E71B4E1 /* PiperTTSAudioUnit.swift */,
+			);
+			path = AudioUnit;
+			sourceTree = "<group>";
+		};
+		4F914061D9A190DF0A98B3A2 /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				4792A61E9474AC6270B2F461 /* PiperAppUtils-Info.plist */,
+				53F6B3A911A7E4430E183579 /* PiperTests-Info.plist */,
+				3429D4234640E18CDF307A27 /* PiperTTSLogic-Info.plist */,
+				C0AB3D31E4E39A49B1747093 /* Screenshots-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		5229C21004BAB0933AD0EA8D /* VoiceLicenses */ = {
+			isa = PBXGroup;
+			children = (
+				B6DFEBDE1C202A8C27AB38CB /* VoiceLicensesHostModel.swift */,
+				4F2576ECCD9AB9B73E11794D /* VoiceLicensesView.swift */,
+				A3F124E05793A1C87C98EFBE /* VoiceLicensesViewModel.swift */,
+			);
+			path = VoiceLicenses;
+			sourceTree = "<group>";
+		};
+		63F29B80BF386CCB3826C80D /* Screenshots */ = {
+			isa = PBXGroup;
+			children = (
+				B0E2FF4E2016B442BDFF17FA /* ScreenshotTests.swift */,
+			);
+			path = Screenshots;
+			sourceTree = "<group>";
+		};
+		64D9A22D68F588F8E567A46D /* PiperTests */ = {
+			isa = PBXGroup;
+			children = (
+				FD1B78D338986C2156D9BBB1 /* AlignmentMarkerTests.swift */,
+				6B0F766A78E05AB698DA8A56 /* AudioResamplerTests.swift */,
+				D52E056E70CBB8D67018C920 /* AudioUnitIntegrationTests.swift */,
+				DF61357C555A1BBFE63CBC27 /* ConstantsTests.swift */,
+				09D4673377DA2BC45C41A9DB /* DemoTextTests.swift */,
+				8A5837FAAFD25F29B732726B /* FileManagerModelPathsSplitTests.swift */,
+				C58BB5D84E683AF140F31FAD /* FileManagerModelPathsTests.swift */,
+				456F140837467F1FF08B4740 /* FloatRingBufferTests.swift */,
+				E75DCE94F4C01551911BBC5A /* InstalledOnlyVoicesTests.swift */,
+				D1DB6E4C1AE29E7E37A49EEF /* LanguageAudioTests.swift */,
+				CA020C0DD0701EA343D03ECE /* LoggerTests.swift */,
+				3CA9D4AC10116B9FBA122067 /* LongUtteranceBufferTests.swift */,
+				1342525AEC8A6500D230EE62 /* ModelInfoSpeakerIdTests.swift */,
+				EBBC459C6C80AB71F97C467A /* ModelInfoTests.swift */,
+				7489608B0C0C80D2ADAC267E /* OpenJTalkDataManagerTests.swift */,
+				3B70412BC727105233A31B74 /* OpenJTalkFunctionalTests.swift */,
+				5EF1A8334DA9A49E4C447B36 /* PiperManagerPlaybackTests.swift */,
+				55F1902372C62C22E7351AA6 /* RenderBufferDrainPrimingLifecycleTests.swift */,
+				5FF0358F5790E96042EC537A /* RenderBufferDrainPrimingTests.swift */,
+				3CD5315534697F569C12714F /* RenderBufferDrainTests.swift */,
+				1B6716A388B2BB1ECB404F14 /* RenderPullWaiterGapTests.swift */,
+				6AB2657FEAEE38CA8D2A6C0B /* RenderPullWaiterRegressionTests.swift */,
+				421BC356EB90A8A705CC439B /* RenderPullWaiterTestHelpers.swift */,
+				758F9E731FB104911C0397F4 /* RenderPullWaiterTests.swift */,
+				65818446462C5F1A312105D1 /* RequestGenerationGateTests.swift */,
+				27B3AEE3C91AFD9A5C61811C /* StreamingVoicesTests.swift */,
+				6C334A8A80145F3902F3EAD8 /* SystemVoiceVisibilityTests.swift */,
+				27595CE026DE5B66D3888FA0 /* VoiceDecodingTests.swift */,
+				1145A59E10FD775A94A40541 /* VoiceHostModelRefreshTests.swift */,
+				58F5F0830FC2BFE4BCAA4B60 /* VoiceUpdateCheckerStreamingTests.swift */,
+				7CC87322012BE58348614DE7 /* VoiceUpdateCheckerTests.swift */,
+			);
+			path = PiperTests;
+			sourceTree = "<group>";
+		};
+		6810751B2B20A656235E31BF /* PiperAppUtils */ = {
+			isa = PBXGroup;
+			children = (
+				053C7127E38E83640BB3BF8D /* API */,
+				3654CFE1E4E8E73939BED97C /* FileManager */,
+				7CF2219D09284982E1288E8C /* AVAudioFormat+Utils.swift */,
+				96703A99B6AC2BBCE4343117 /* AVSpeechSynthesisProviderRequest.swift */,
+				4C347B4BB6162865502D110F /* AVSpeechSynthesisProviderVoice+Utils.swift */,
+				8E318FA8A2390360F6B16699 /* Constants.swift */,
+				794A48CFBEE7E62675E338F3 /* Logger.swift */,
+			);
+			path = PiperAppUtils;
+			sourceTree = "<group>";
+		};
+		68EC7E972EF32CA332D04C16 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				B010A52FA1E9877A797317C0 /* HelpView.swift */,
+				506E53E84D180FAACD210E40 /* LanguageVoicesView.swift */,
+				786F9A273CCC0471FF440774 /* MainHostModel.swift */,
+				4FBA6A10F665B172A8AA45BC /* MainView.swift */,
+				DB97E4EA8D00013EC2218368 /* MainViewModel.swift */,
+				5D5F7934F7A17F615A5B391C /* VoiceRowView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		6CA9ADD62F8E16AFB167F8EB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				550139BC8C9FE0029A15C2B5 /* OpenJTalkManifest.swift */,
+				3D02A5018B3EC62041A8C360 /* TrainingData.swift */,
+				1CA0C6345386984046CAE4BE /* Voice.swift */,
+				E13533BDCC29B7AE01593053 /* Voice+Installed.swift */,
+				3A319492F4F4D494E53369EF /* VoiceConfig.swift */,
+				FBCA3AC71383F73D517ABF6B /* VoiceFile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6CCC1E358463CED7D55A6CEA /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				568F4FA10DD0BCCD83BA681C /* app_debug.xcconfig */,
+				4F0DC69AC8FCD6302489AFAB /* app_release.xcconfig */,
+				57C2B32622190D9C4E9724D0 /* extension_debug.xcconfig */,
+				99B44742C439CFBF57EC19F3 /* extension_release.xcconfig */,
+				A73E816D09B102382B11DD19 /* utils_debug.xcconfig */,
+				AA79450824FFC00308798B28 /* utils_release.xcconfig */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		6E8DCBEC37ACB526140A9308 /* VoiceView */ = {
+			isa = PBXGroup;
+			children = (
+				2332AEC70F47060636738FFA /* VoiceFileTransferable.swift */,
+				BAD665EDF7E2F7C35B0311D7 /* VoiceHostModel.swift */,
+				28D2A43AE21B84B08003132E /* VoiceView.swift */,
+				519F16D7B192DB1DFCE08E92 /* VoiceViewModel.swift */,
+			);
+			path = VoiceView;
+			sourceTree = "<group>";
+		};
+		774937287F41CEE3C639EA0C /* SharedViews */ = {
+			isa = PBXGroup;
+			children = (
+				2EF92D5297A7D01570CB305C /* AboutLibView.swift */,
+				A9B770EC8EF98BCF75E76FEE /* CenteredContent.swift */,
+				F8699309FBF875E8205E6DB3 /* CircularProgressView.swift */,
+				3F1F1E7BF209F687639F304D /* InfoViewRow.swift */,
+				424AAE50F40E67F7150AF5F6 /* ModelInfoView.swift */,
+			);
+			path = SharedViews;
+			sourceTree = "<group>";
+		};
+		7DCBC03027DB526ABAEBE743 /* Flows */ = {
+			isa = PBXGroup;
+			children = (
+				BD3911B489AB29F13B848DEB /* ImportVoice */,
+				68EC7E972EF32CA332D04C16 /* Main */,
+				3E654507EAF2758EE1D6C9CA /* Settings */,
+				5229C21004BAB0933AD0EA8D /* VoiceLicenses */,
+				85C96C0354EEC2E6BFE0D1FB /* VoicesList */,
+				6E8DCBEC37ACB526140A9308 /* VoiceView */,
+			);
+			path = Flows;
+			sourceTree = "<group>";
+		};
+		824175B235DE4A9DBE67E676 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				35E8B6585DC26CF1C803DD89 /* Localization */,
+				526F1FF2626FE6C5603E6ED9 /* Assets.xcassets */,
+				0D18CAF67E7F762623965DCE /* G2PW.xcassets */,
+				CFC2EEACDC432FE1341BFE6C /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		85C96C0354EEC2E6BFE0D1FB /* VoicesList */ = {
+			isa = PBXGroup;
+			children = (
+				BCBDCFAD6E31CD9AEF195F78 /* Item */,
+			);
+			path = VoicesList;
+			sourceTree = "<group>";
+		};
+		891C20889207372BCB5F3C61 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				76C193B1C2EC52D09C72BB4E /* PiperAudioUnit.swift */,
+				9E091EDAD97886074EF20F9F /* PiperManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		A5811DE8696DEA1E42CDE52B /* PiperApp */ = {
+			isa = PBXGroup;
+			children = (
+				408C58DCE6D3A374C459B5F3 /* BuildScripts */,
+				824175B235DE4A9DBE67E676 /* Resources */,
+				0700F9C442AC31B6002240A9 /* Sources */,
+			);
+			path = PiperApp;
+			sourceTree = "<group>";
+		};
+		A6CCDCCDB9CFAA6E44837AAA /* PiperTTS */ = {
+			isa = PBXGroup;
+			children = (
+				BFB6C9BFF4B5D3467D5A913C /* Sources */,
+				6532BD0B17AF0485ECF7AADF /* Info.plist */,
+			);
+			path = PiperTTS;
+			sourceTree = "<group>";
+		};
+		BCBDCFAD6E31CD9AEF195F78 /* Item */ = {
+			isa = PBXGroup;
+			children = (
+				826F8D03CFD104D7097DB9BE /* VoiceItemHostModel.swift */,
+				074A6A1CC3A5E7BEDD8C2C4C /* VoiceItemView.swift */,
+				0CDDCFFA280D7F1351A27CE3 /* VoiceItemViewModel.swift */,
+			);
+			path = Item;
+			sourceTree = "<group>";
+		};
+		BD3911B489AB29F13B848DEB /* ImportVoice */ = {
+			isa = PBXGroup;
+			children = (
+				B07568A093646E6240B2666D /* ImportVoiceHostModel.swift */,
+				EE93606C199EE6B6BFCA4854 /* ImportVoiceView.swift */,
+				996DA863AB5530B1E22C4739 /* ImportVoiceViewModel.swift */,
+			);
+			path = ImportVoice;
+			sourceTree = "<group>";
+		};
+		BFB6C9BFF4B5D3467D5A913C /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4483D3A6993D1A704A01AD0F /* AudioUnit */,
+				F73C0A27D97115609C5F6A64 /* AudioUnitFactory */,
+				D406BF30F06C5F41148F7DD0 /* Extension */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		C88548B7B4FC9082EB20ACC3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6D144667E5857F18DD05D4C /* data.framework */,
+				DD1DF6A4ED75F4AB0D4DB963 /* espeak-ng_data.bundle */,
+				B09CA1C4750CFBDD0BDE52C2 /* libespeak_ng.framework */,
+				058485448DDA93BAD81FC3BC /* libsonic.framework */,
+				5A954D7275FB86BEFE143072 /* libucd.framework */,
+				CE344C9FAB366388D54CDF9D /* openjtalk.framework */,
+				BDA2E66A77C1DDA665ADCCBE /* piper_objc.framework */,
+				2191C4613918ED751D7712D7 /* piper_utils.framework */,
+				74E36A409EFC22E90DD7845B /* Piper.app */,
+				0F7E4A2FAE1523A3981DC799 /* piper.framework */,
+				FD7FE13D2F761C45A7491E08 /* PiperAppUtils.framework */,
+				B19D30D1EBE02066778B9C5D /* PiperTests.xctest */,
+				EA4E74297077BD16013EE1F1 /* PiperTTS.appex */,
+				CCC82502D4BC5882D192B754 /* PiperTTSLogic.framework */,
+				41A637E502539E8A9C913FF2 /* Screenshots.xctest */,
+				127B501FDDAE050C24EBCB85 /* ZIPFoundation_ZIPFoundation.bundle */,
+				0EABA81698DE7144DA38031E /* ZIPFoundation.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D406BF30F06C5F41148F7DD0 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				50EFBC7D82AFE224C801544F /* String.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		D9DDDCD2D83A56C6232143DD /* Entitlements */ = {
+			isa = PBXGroup;
+			children = (
+				61A42BA19C868E8158950B10 /* Piper.entitlements */,
+				CDDC3BF76A63ED4F6A47F6C7 /* PiperTTS.entitlements */,
+			);
+			path = Entitlements;
+			sourceTree = "<group>";
+		};
+		E0C258A591BDA1917BD843DD /* PiperTTSLogic */ = {
+			isa = PBXGroup;
+			children = (
+				DAF5E1D1A9B7B6369DFC8A9D /* AudioResampler.swift */,
+				09C4074A20AE4F80E3C38B66 /* FloatRingBuffer.swift */,
+				D7AA2FFE96F09F8781B2859F /* RenderBufferDrain.swift */,
+				D2540315BFD924B6E5783B3D /* RenderPullWaiter.swift */,
+				F2598A019441C8C296147214 /* RequestGenerationGate.swift */,
+			);
+			path = PiperTTSLogic;
+			sourceTree = "<group>";
+		};
+		ED423C1AEE6D68D48AEC1F38 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				774937287F41CEE3C639EA0C /* SharedViews */,
+				56FB7687F523532C704253DA /* Array.swift */,
+				70660D2172F05BF102FCAC6D /* AUAudioUnit.swift */,
+				1A2098145E2D7CC461EA8F60 /* Bundle.swift */,
+				2432EB77563695D7DBC69075 /* DemoText.swift */,
+				18DC001BE55809279749D8A4 /* FileManager.swift */,
+				2CDAB23B99F5B9FE59032D57 /* G2PWDataManager.swift */,
+				A0A22AFB60F5F745964ABA94 /* ModelChangeDelegate.swift */,
+				A058466099BF644348783308 /* ModelFormat.swift */,
+				908C7404890C965762A9F37D /* OpenJTalkDataManager.swift */,
+				B97B8A4A3F0E173915F67114 /* PiperColor.swift */,
+				AA68ABC06CBC0DAA0E895AE9 /* SpeechSynthesizer.swift */,
+				A026DA573965F3C82843B9BF /* StreamingVoices.swift */,
+				5AFD6989016CF6DBD20851CF /* String.swift */,
+				644FFF4A4553A967FE36909F /* SystemVoiceVisibility.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		F73C0A27D97115609C5F6A64 /* AudioUnitFactory */ = {
+			isa = PBXGroup;
+			children = (
+				AC2C69C05CB94D216B543DC8 /* AudioUnitFactory.swift */,
+			);
+			path = AudioUnitFactory;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1349EADBE26AD30D510606B0 /* PiperTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E429F70E287AF6EAF708F486 /* Build configuration list for PBXNativeTarget "PiperTests" */;
+			buildPhases = (
+				0B44C74047EC613BED18F428 /* Sources */,
+				ABE9306B727B632D5C4A4C10 /* Resources */,
+				C65B842AF0DE70B14BA3F43A /* Frameworks */,
+				164F1B646BEF98305D6826C6 /* Embed Frameworks */,
+				55076FF3D02758855B99DF3A /* Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3C57BDE6BEFEA22E5A04276A /* PBXTargetDependency */,
+				B4592486CE9921DAAB54704C /* PBXTargetDependency */,
+				8A2B8C78A9E63F21B2FCFC1D /* PBXTargetDependency */,
+			);
+			name = PiperTests;
+			packageProductDependencies = (
+			);
+			productName = PiperTests;
+			productReference = B19D30D1EBE02066778B9C5D /* PiperTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		717B21AEDA3368479C03F7BB /* PiperAppUtils */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB3DEFE6719D1E28268B5083 /* Build configuration list for PBXNativeTarget "PiperAppUtils" */;
+			buildPhases = (
+				423C56E111AE8F1125AF2FE2 /* Sources */,
+				59F62AC93B7E4B7EF4E596A7 /* Resources */,
+				8635ED1077BC9B926A315569 /* Frameworks */,
+				5194C3ADB8D4B8D3075B0C7A /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PiperAppUtils;
+			packageProductDependencies = (
+			);
+			productName = PiperAppUtils;
+			productReference = FD7FE13D2F761C45A7491E08 /* PiperAppUtils.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		920A33CA464BED712B0AE3E8 /* Piper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E22FCA0959070E91C70BE50 /* Build configuration list for PBXNativeTarget "Piper" */;
+			buildPhases = (
+				B13BCAEF1BF34B5F9DEF470B /* Run SwiftLint Autocorrector */,
+				DBCF7C392CDC2A411E4F9908 /* Sources */,
+				AD399FCD4E1F701578B2404D /* Resources */,
+				AE6F234A499C86BF1A90D35C /* Embed Foundation Extensions */,
+				64D9597E7B082FE0A14BBE4A /* Frameworks */,
+				0736F8D6DC335AF99D62228C /* Embed Frameworks */,
+				1968DE659FE587B9426516FA /* Dependencies */,
+				7076DB98E25898513C4FFF24 /* Run SwiftLint Analyzer */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EBC2AD4E104E179FB2183BF4 /* PBXTargetDependency */,
+				BF100A3CD5980E181501A0B3 /* PBXTargetDependency */,
+			);
+			name = Piper;
+			packageProductDependencies = (
+			);
+			productName = Piper;
+			productReference = 74E36A409EFC22E90DD7845B /* Piper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		970C39FEFF64D14CD8A33E0F /* PiperTTS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B384AA40288AF72B94A731D /* Build configuration list for PBXNativeTarget "PiperTTS" */;
+			buildPhases = (
+				12D895A28BD688233D6D7C27 /* Sources */,
+				D86DA82959E55BADB6E5EBFB /* Resources */,
+				CCD48A33769618D3E3174367 /* Frameworks */,
+				D541D74EA371195789634D9A /* Embed Frameworks */,
+				9A804A03CF797AF2EB70CC8D /* Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AADC1FAF0B0809A586001F4D /* PBXTargetDependency */,
+				F6A4761CF1FF97FA9279787E /* PBXTargetDependency */,
+			);
+			name = PiperTTS;
+			packageProductDependencies = (
+			);
+			productName = PiperTTS;
+			productReference = EA4E74297077BD16013EE1F1 /* PiperTTS.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9E5863C317AB45E5613269DB /* PiperTTSLogic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 916BEB6003CE32E1A72D6178 /* Build configuration list for PBXNativeTarget "PiperTTSLogic" */;
+			buildPhases = (
+				7EF9480CA061CBA577418FFB /* Sources */,
+				8865090D0298643208F225C7 /* Resources */,
+				BB4FFEC5C7BED89A92CB6055 /* Frameworks */,
+				9C8EA34868A4EF7477590736 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PiperTTSLogic;
+			packageProductDependencies = (
+			);
+			productName = PiperTTSLogic;
+			productReference = CCC82502D4BC5882D192B754 /* PiperTTSLogic.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		C54E7FFF28AA1EEFE837B718 /* Screenshots */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 797F9B31E436A0FEF5A81AF8 /* Build configuration list for PBXNativeTarget "Screenshots" */;
+			buildPhases = (
+				B051A8A3000F3B0FFD540B4E /* Sources */,
+				06BEAADDDDDEAFE0D381C974 /* Resources */,
+				E5B4CE14D2F95706B2AD1C12 /* Frameworks */,
+				DF42367C9AAC201184B1B4B5 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0FE7DF8CF89B408050DDBB06 /* PBXTargetDependency */,
+			);
+			name = Screenshots;
+			packageProductDependencies = (
+			);
+			productName = Screenshots;
+			productReference = 41A637E502539E8A9C913FF2 /* Screenshots.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E186930C0965334FBEA16365 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				ORGANIZATIONNAME = "Ihor Shevchuk";
+				TargetAttributes = {
+					1349EADBE26AD30D510606B0 = {
+						TestTargetID = 920A33CA464BED712B0AE3E8;
+					};
+					C54E7FFF28AA1EEFE837B718 = {
+						TestTargetID = 920A33CA464BED712B0AE3E8;
+					};
+				};
+			};
+			buildConfigurationList = BD6F12274D3EA31F86901594 /* Build configuration list for PBXProject "Piper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 40A7A4975056750DC8F36674;
+			productRefGroup = C88548B7B4FC9082EB20ACC3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				920A33CA464BED712B0AE3E8 /* Piper */,
+				717B21AEDA3368479C03F7BB /* PiperAppUtils */,
+				970C39FEFF64D14CD8A33E0F /* PiperTTS */,
+				9E5863C317AB45E5613269DB /* PiperTTSLogic */,
+				1349EADBE26AD30D510606B0 /* PiperTests */,
+				C54E7FFF28AA1EEFE837B718 /* Screenshots */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		06BEAADDDDDEAFE0D381C974 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59F62AC93B7E4B7EF4E596A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8865090D0298643208F225C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABE9306B727B632D5C4A4C10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69AEAD60A5CDDB7B72D42FBC /* ZIPFoundation_ZIPFoundation.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD399FCD4E1F701578B2404D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				065D93A8FC76B294907DEBC6 /* Assets.xcassets in Resources */,
+				F6DC750E292CFB5F1D68C25D /* G2PW.xcassets in Resources */,
+				595A49583A8E0006218D0BF5 /* Localizable.xcstrings in Resources */,
+				8BBBABD5905DF8EBA1C557A3 /* ZIPFoundation_ZIPFoundation.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86DA82959E55BADB6E5EBFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16055081386E9E256CFB3C50 /* espeak-ng_data.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7076DB98E25898513C4FFF24 /* Run SwiftLint Analyzer */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Run SwiftLint Analyzer";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"$FASTLANE_SNAPSHOT\" = \"YES\" ]; then\n  echo \"Skipping SwiftLint Analyzer for snapshot\"\n  exit 0\nfi\n./PiperApp/BuildScripts/Linting/SwiftLint/RunSwiftLint.sh --reporter xcode";
+		};
+		B13BCAEF1BF34B5F9DEF470B /* Run SwiftLint Autocorrector */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Run SwiftLint Autocorrector";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"$FASTLANE_SNAPSHOT\" = \"YES\" ]; then\n  echo \"Skipping SwiftLint for snapshot\"\n  exit 0\nfi\n./PiperApp/BuildScripts/Linting/SwiftLint/RunSwiftLint.sh --fix --reporter xcode";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0B44C74047EC613BED18F428 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A57DB48672FA203E03DBCCC5 /* AlignmentMarkerTests.swift in Sources */,
+				0B74046BEEC63066CB2A1AA6 /* AudioResamplerTests.swift in Sources */,
+				9A474B48A495C7C54FC9BDD6 /* AudioUnitIntegrationTests.swift in Sources */,
+				CE88E1AC394296448295907B /* ConstantsTests.swift in Sources */,
+				9C68408C78478DB918B8FAF6 /* DemoTextTests.swift in Sources */,
+				CE6ABF321F8D4B8E31FC523C /* FileManagerModelPathsSplitTests.swift in Sources */,
+				4EDE98667FE506890B106FA1 /* FileManagerModelPathsTests.swift in Sources */,
+				6E56BF0CCF65C982906EA4F7 /* FloatRingBufferTests.swift in Sources */,
+				9E1E84EF07335BF17D294E2B /* InstalledOnlyVoicesTests.swift in Sources */,
+				E052B1B0BD75E57264EB59F2 /* LanguageAudioTests.swift in Sources */,
+				F5426EFF7C235E23EE42A2DE /* LoggerTests.swift in Sources */,
+				9C1D907F6FC884BBEFC3300A /* LongUtteranceBufferTests.swift in Sources */,
+				4D23E3112C66123FBD2AD4B0 /* ModelInfoSpeakerIdTests.swift in Sources */,
+				1BDC919C9BC469B96AA39312 /* ModelInfoTests.swift in Sources */,
+				0CD8BE343743A9A3DE65C54F /* OpenJTalkDataManagerTests.swift in Sources */,
+				A17110A55588D6037C8DF1FF /* OpenJTalkFunctionalTests.swift in Sources */,
+				DA25F31A942EBACCE3EE2E5F /* PiperManagerPlaybackTests.swift in Sources */,
+				7E65D5D9482904E35E627851 /* RenderBufferDrainPrimingLifecycleTests.swift in Sources */,
+				214A22867D86673FFC9E63E7 /* RenderBufferDrainPrimingTests.swift in Sources */,
+				F68322D10365686B0A37B082 /* RenderBufferDrainTests.swift in Sources */,
+				A9E9C6FB1DEC5C4C46272DB2 /* RenderPullWaiterGapTests.swift in Sources */,
+				37C7212C540509B139653E63 /* RenderPullWaiterRegressionTests.swift in Sources */,
+				C95D7D0A7F5B0E642A8E008D /* RenderPullWaiterTestHelpers.swift in Sources */,
+				E2B0209AF271C66AE4D6BE60 /* RenderPullWaiterTests.swift in Sources */,
+				74C58DFE1A41D04AAA945750 /* RequestGenerationGateTests.swift in Sources */,
+				D533AEDF6D9F7038D5C847A0 /* StreamingVoicesTests.swift in Sources */,
+				88C61CFC9AC88FF1C05DF4D3 /* SystemVoiceVisibilityTests.swift in Sources */,
+				62F8999E68546A44AF288EA4 /* VoiceDecodingTests.swift in Sources */,
+				1715AA628087253FCD5BAFB9 /* VoiceHostModelRefreshTests.swift in Sources */,
+				730973AA3C32216927DA017E /* VoiceUpdateCheckerStreamingTests.swift in Sources */,
+				6C19F674E10F33D4DAAB0549 /* VoiceUpdateCheckerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		12D895A28BD688233D6D7C27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				261703B950DF18D4D4198BD4 /* PiperMessageChannel.swift in Sources */,
+				1B810C4F18738A72CDA46E09 /* PiperTTSAudioUnit.swift in Sources */,
+				93C7E73071EDBEAAF4B0A4A1 /* AudioUnitFactory.swift in Sources */,
+				05FAF2D162A5CB14C0820A88 /* String.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		423C56E111AE8F1125AF2FE2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1EF1DDE5FB26766DF38955C /* Audio.swift in Sources */,
+				26FBA409FFB03F25926E4287 /* Language.swift in Sources */,
+				CC517AE89683B0766AD82C6F /* MessageChannelKeys.swift in Sources */,
+				F587F4CF3370F3579E4E7F68 /* ModelInfo.swift in Sources */,
+				50D029F9328C2C5B8125F294 /* AVAudioFormat+Utils.swift in Sources */,
+				BAA3712C6C3631CDDC8B9ABF /* AVSpeechSynthesisProviderRequest.swift in Sources */,
+				9BBBF8BC95F02DFF7435F2E2 /* AVSpeechSynthesisProviderVoice+Utils.swift in Sources */,
+				B94C759839EBCB0BF3B0A017 /* Constants.swift in Sources */,
+				3EE19307A33337529F8DA8BD /* FIleConstants.swift in Sources */,
+				294ECDF88E403B460196D0FD /* FileBacked.swift in Sources */,
+				BE3DE5D5772527DF48C89A39 /* FileManager.swift in Sources */,
+				9874F793EE191626789DFBF0 /* Logger.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7EF9480CA061CBA577418FFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B276C6658DD2C4177601E5DE /* AudioResampler.swift in Sources */,
+				C3AF9713ACFCCA891D72F125 /* FloatRingBuffer.swift in Sources */,
+				5A2270590B5B608933B4F064 /* RenderBufferDrain.swift in Sources */,
+				895B281E06E1338963BC8557 /* RenderPullWaiter.swift in Sources */,
+				A4C2260CA37F3D65F11847C3 /* RequestGenerationGate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B051A8A3000F3B0FFD540B4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D5C7EFED14581BD80ED8C3E /* ScreenshotTests.swift in Sources */,
+				3B7E51045FCEB7B09AA1D8E0 /* SnapshotHelper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBCF7C392CDC2A411E4F9908 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8BA0F5F2DF0CA169C1E8F24 /* TuistAssets+Piper.swift in Sources */,
+				B6154CBB162A8F176142C630 /* TuistBundle+Piper.swift in Sources */,
+				F7E4D04C5831A365D0AD6DAF /* AppManager.swift in Sources */,
+				295F2B158B9F61733A97C9F1 /* ApplicationDelegate.swift in Sources */,
+				EA1C04893609C2CDD9EE6304 /* PiperApp.swift in Sources */,
+				944059B7D5BF57D7C1F6BA11 /* ImportVoiceHostModel.swift in Sources */,
+				3963DDA91E84F9D9A0DB530E /* ImportVoiceView.swift in Sources */,
+				A64562475B9380F0A2E5B71D /* ImportVoiceViewModel.swift in Sources */,
+				9D047476D106A1B9F5BDF3CE /* HelpView.swift in Sources */,
+				E50109A6F3881E6D2CE3BD77 /* LanguageVoicesView.swift in Sources */,
+				9D3979537A246DD18D807C7E /* MainHostModel.swift in Sources */,
+				6C08A4549D0EB5D8552C2393 /* MainView.swift in Sources */,
+				D381AA84D55E4F820ADACCBC /* MainViewModel.swift in Sources */,
+				5F611017C49D5E35707D783C /* VoiceRowView.swift in Sources */,
+				8D1AA6806B19B2BC7C152F2C /* SettingsHostModel.swift in Sources */,
+				5E684C2073386B996669A8AE /* SettingsView.swift in Sources */,
+				6F2AC076677625767867AA8A /* SettingsViewModel.swift in Sources */,
+				B88830EBD683CCCD8C80517B /* VoiceLicensesHostModel.swift in Sources */,
+				A94629DFF9F1473D5B8DB18B /* VoiceLicensesView.swift in Sources */,
+				3F65E60C19B8A4413569A918 /* VoiceLicensesViewModel.swift in Sources */,
+				E21507700A4F6F76F4B43277 /* VoiceFileTransferable.swift in Sources */,
+				E7B39B8BE82EF12175330985 /* VoiceHostModel.swift in Sources */,
+				EFEF1595360642966F60172D /* VoiceView.swift in Sources */,
+				7F5E38ECD36093E51F40D156 /* VoiceViewModel.swift in Sources */,
+				66D068D6044337F2F9C609F0 /* VoiceItemHostModel.swift in Sources */,
+				A6CBE5A5483EF5CD46AA6586 /* VoiceItemView.swift in Sources */,
+				48AF97B7068FED8E3541CBDC /* VoiceItemViewModel.swift in Sources */,
+				ADFFA32E5C6D8D65EF01B6EA /* PiperAudioUnit.swift in Sources */,
+				90FD7857BE94EF6714FB312A /* PiperManager.swift in Sources */,
+				7DFDCBE2149B735E2E03EEBF /* AUAudioUnit.swift in Sources */,
+				1C044BFDCA46FCBBEBF442C0 /* Array.swift in Sources */,
+				637396F1C622ACEAF78E4421 /* Bundle.swift in Sources */,
+				DF604B029E5FA5F5556574BD /* DemoText.swift in Sources */,
+				4E74B173C6B09E926E5D5043 /* FileManager.swift in Sources */,
+				9986BCACFF99AF84A56052A0 /* G2PWDataManager.swift in Sources */,
+				DACD5E0D39CA1FFA9A186549 /* ModelChangeDelegate.swift in Sources */,
+				B5A9BECD26832F94624C36B5 /* ModelFormat.swift in Sources */,
+				3795208586BF2A2F72163678 /* OpenJTalkDataManager.swift in Sources */,
+				F97D1A558591AFC83F63A01B /* PiperColor.swift in Sources */,
+				7911156580ACFA436BB0EC33 /* AboutLibView.swift in Sources */,
+				BDCB942400FE43300774B621 /* CenteredContent.swift in Sources */,
+				897130A3C1D7C7679E5CCC41 /* CircularProgressView.swift in Sources */,
+				FA3FC2666395870063F0AB14 /* InfoViewRow.swift in Sources */,
+				9EA0F5E42B50DD441E99A7E2 /* ModelInfoView.swift in Sources */,
+				48DD630111B88C6E73AEEA16 /* SpeechSynthesizer.swift in Sources */,
+				7F60FE7D170943536FC7F284 /* StreamingVoices.swift in Sources */,
+				79BEBFF57E77E47503EB32A9 /* String.swift in Sources */,
+				F0AEE6F9B4C3487E2EB7A792 /* SystemVoiceVisibility.swift in Sources */,
+				103C12CEBDCCB92415F78544 /* OpenJTalkManifest.swift in Sources */,
+				3CD2530A37284E8301EB17FB /* TrainingData.swift in Sources */,
+				0B9BE4296F14AA213C507731 /* Voice+Installed.swift in Sources */,
+				C46DB89F8E4D287CF4D69069 /* Voice.swift in Sources */,
+				414FF70149442AD9C5E2D774 /* VoiceConfig.swift in Sources */,
+				B0A1EB7A8C4076555981395C /* VoiceFile.swift in Sources */,
+				BBC49326718C6C47CBA2C957 /* VoiceLoader.swift in Sources */,
+				545B749D725C975F585EFE2B /* VoiceLoaderDownloads.swift in Sources */,
+				9249BECA55AB411D23EBF109 /* VoiceUpdateChecker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0FE7DF8CF89B408050DDBB06 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Piper;
+			target = 920A33CA464BED712B0AE3E8 /* Piper */;
+			targetProxy = 30D3E1EC0D8B1ACDCADE0307 /* PBXContainerItemProxy */;
+		};
+		3C57BDE6BEFEA22E5A04276A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Piper;
+			target = 920A33CA464BED712B0AE3E8 /* Piper */;
+			targetProxy = 65337B70DA786A8B7CFBC2C5 /* PBXContainerItemProxy */;
+		};
+		8A2B8C78A9E63F21B2FCFC1D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PiperTTSLogic;
+			target = 9E5863C317AB45E5613269DB /* PiperTTSLogic */;
+			targetProxy = F4EE0C42B65EAA0D4E64B1EB /* PBXContainerItemProxy */;
+		};
+		AADC1FAF0B0809A586001F4D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PiperAppUtils;
+			target = 717B21AEDA3368479C03F7BB /* PiperAppUtils */;
+			targetProxy = 9894BD54F99A35B92DD5F6B4 /* PBXContainerItemProxy */;
+		};
+		B4592486CE9921DAAB54704C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PiperAppUtils;
+			target = 717B21AEDA3368479C03F7BB /* PiperAppUtils */;
+			targetProxy = F60F49EBB78B97D6703B1116 /* PBXContainerItemProxy */;
+		};
+		BF100A3CD5980E181501A0B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PiperTTS;
+			target = 970C39FEFF64D14CD8A33E0F /* PiperTTS */;
+			targetProxy = D586738BDE32E789679F052A /* PBXContainerItemProxy */;
+		};
+		EBC2AD4E104E179FB2183BF4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PiperAppUtils;
+			target = 717B21AEDA3368479C03F7BB /* PiperAppUtils */;
+			targetProxy = 96383E55DD095F242C3C45C8 /* PBXContainerItemProxy */;
+		};
+		F6A4761CF1FF97FA9279787E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PiperTTSLogic;
+			target = 9E5863C317AB45E5613269DB /* PiperTTSLogic */;
+			targetProxy = 20D1E9584A9B981214446231 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		199ACF4FC54EC43FBC442766 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = "Derived/InfoPlists/Screenshots-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Screenshots-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Screenshots-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = Screenshots;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Piper;
+			};
+			name = Debug;
+		};
+		1EB7C7B0AE0A0CA2B62E18D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		351E4188AE72481C875BCC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57C2B32622190D9C4E9724D0 /* extension_debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Derived/Entitlements/PiperTTS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DYWHFH6727;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/artifacts/piper1-gpl-spm/onnxruntime",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = PiperTTS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTTS-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTTS-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper.pipertts;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = dev.gakk.piper.pipertts;
+				PRODUCT_NAME = PiperTTS;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3E0752BC1242E40598542164 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		47C8B5BFAB59A273A58E7C51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A73E816D09B102382B11DD19 /* utils_debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DYWHFH6727;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/PiperAppUtils-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper.sharedutils;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = dev.gakk.piper.sharedutils;
+				PRODUCT_NAME = PiperAppUtils;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5DD06FAB6F200C24EAE48667 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = "Derived/InfoPlists/Screenshots-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Screenshots-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Screenshots-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = Screenshots;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Piper;
+			};
+			name = Release;
+		};
+		65E92A04A39FB25AC5104B44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A73E816D09B102382B11DD19 /* utils_debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = "";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = "Derived/InfoPlists/PiperTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTests-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTests-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.ihor-shevchuk.piper.tests";
+				PRODUCT_NAME = PiperTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Piper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Piper";
+				TEST_TARGET_NAME = Piper;
+			};
+			name = Debug;
+		};
+		70EF7E8D972801F941A4FC7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A73E816D09B102382B11DD19 /* utils_debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/PiperTTSLogic-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER).logic";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper.sharedutils.logic;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = dev.gakk.piper.sharedutils.logic;
+				PRODUCT_NAME = PiperTTSLogic;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7FEC8F3DE3EB978F1AF97C7A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 99B44742C439CFBF57EC19F3 /* extension_release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Derived/Entitlements/PiperTTS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DYWHFH6727;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/artifacts/piper1-gpl-spm/onnxruntime",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = PiperTTS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTTS-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTTS-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper.pipertts;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = dev.gakk.piper.pipertts;
+				PRODUCT_NAME = PiperTTS;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		847B51A9B2BA9E7C829C03D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 568F4FA10DD0BCCD83BA681C /* app_debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Derived/Entitlements/Piper.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DYWHFH6727;
+				ENABLE_PREVIEWS = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = PiperApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Piper-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Piper-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper;
+				PRODUCT_NAME = Piper;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		85D809DFC344A6C8CA83723B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA79450824FFC00308798B28 /* utils_release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/PiperAppUtils-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper.sharedutils;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = dev.gakk.piper.sharedutils;
+				PRODUCT_NAME = PiperAppUtils;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9B40A756D5CE93BD55692533 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA79450824FFC00308798B28 /* utils_release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/PiperTTSLogic-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER).logic";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper.sharedutils.logic;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = dev.gakk.piper.sharedutils.logic;
+				PRODUCT_NAME = PiperTTSLogic;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9C72FB54C4F8B4BEA03A169A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA79450824FFC00308798B28 /* utils_release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = "";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = "Derived/InfoPlists/PiperTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTests-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/PiperTests-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.ihor-shevchuk.piper.tests";
+				PRODUCT_NAME = PiperTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Piper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Piper";
+				TEST_TARGET_NAME = Piper;
+			};
+			name = Release;
+		};
+		B44257BF70AA4D1D38D89866 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F0DC69AC8FCD6302489AFAB /* app_release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Derived/Entitlements/Piper.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DYWHFH6727;
+				ENABLE_PREVIEWS = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/_repo/src/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libespeak-ng/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libsonic/include",
+					"$(SRCROOT)/.build/checkouts/espeak-ng-spm/Sources/libucd/include",
+					"$(SRCROOT)/.build/checkouts/piper-objc/Sources/piper-objc/utils",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/include",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab/src",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/mecab2njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd2jpcommon",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_phrase",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_accent_type",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_digit",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_long_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_pronunciation",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/njd_set_unvoiced_vowel",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/openjtalk/text2mecab",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/headers",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper-spm/public",
+					"$(SRCROOT)/.build/checkouts/piper1-gpl-spm/piper1-gpl/libpiper/include",
+				);
+				INFOPLIST_FILE = PiperApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Piper-deps.modulemap\"",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -fmodule-map-file=\"$(SRCROOT)/Derived/ModuleMaps/Piper-deps.modulemap\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = dev.gakk.piper;
+				PRODUCT_NAME = Piper;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0E22FCA0959070E91C70BE50 /* Build configuration list for PBXNativeTarget "Piper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				847B51A9B2BA9E7C829C03D1 /* Debug */,
+				B44257BF70AA4D1D38D89866 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B384AA40288AF72B94A731D /* Build configuration list for PBXNativeTarget "PiperTTS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				351E4188AE72481C875BCC0B /* Debug */,
+				7FEC8F3DE3EB978F1AF97C7A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		797F9B31E436A0FEF5A81AF8 /* Build configuration list for PBXNativeTarget "Screenshots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				199ACF4FC54EC43FBC442766 /* Debug */,
+				5DD06FAB6F200C24EAE48667 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		916BEB6003CE32E1A72D6178 /* Build configuration list for PBXNativeTarget "PiperTTSLogic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70EF7E8D972801F941A4FC7C /* Debug */,
+				9B40A756D5CE93BD55692533 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD6F12274D3EA31F86901594 /* Build configuration list for PBXProject "Piper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E0752BC1242E40598542164 /* Debug */,
+				1EB7C7B0AE0A0CA2B62E18D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB3DEFE6719D1E28268B5083 /* Build configuration list for PBXNativeTarget "PiperAppUtils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47C8B5BFAB59A273A58E7C51 /* Debug */,
+				85D809DFC344A6C8CA83723B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E429F70E287AF6EAF708F486 /* Build configuration list for PBXNativeTarget "PiperTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65E92A04A39FB25AC5104B44 /* Debug */,
+				9C72FB54C4F8B4BEA03A169A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E186930C0965334FBEA16365 /* Project object */;
+}

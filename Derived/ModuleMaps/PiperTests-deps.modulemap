@@ -1,0 +1,5 @@
+extern module libespeak_ng "/Users/gakkmedia/Desktop/Projects/piper-app-apple/.build/tuist-derived/ModuleMaps/libespeak_ng/libespeak_ng.modulemap"
+extern module libsonic "/Users/gakkmedia/Desktop/Projects/piper-app-apple/.build/tuist-derived/ModuleMaps/libsonic/libsonic.modulemap"
+extern module libucd "/Users/gakkmedia/Desktop/Projects/piper-app-apple/.build/tuist-derived/ModuleMaps/libucd/libucd.modulemap"
+extern module openjtalk "/Users/gakkmedia/Desktop/Projects/piper-app-apple/.build/tuist-derived/ModuleMaps/openjtalk/openjtalk.modulemap"
+extern module piper "/Users/gakkmedia/Desktop/Projects/piper-app-apple/.build/tuist-derived/ModuleMaps/piper/piper.modulemap"

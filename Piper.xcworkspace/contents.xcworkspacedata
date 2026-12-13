@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:Piper.xcodeproj">
+   </FileRef>
+   <Group
+      location = "container:"
+      name = "Dependencies">
+      <FileRef
+         location = "group:.build/tuist-derived/Projects/ZIPFoundation/ZIPFoundation.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:.build/tuist-derived/Projects/espeak-ng/espeak-ng.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:.build/tuist-derived/Projects/piper-objc/piper-objc.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:.build/tuist-derived/Projects/piper1-gpl/piper1-gpl.xcodeproj">
+      </FileRef>
+   </Group>
+</Workspace>

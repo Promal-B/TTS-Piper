@@ -74,7 +74,7 @@ let project = Project(
                                echo "Skipping SwiftLint for snapshot"
                                exit 0
                              fi
-                             mise run lint --fix
+                             ./PiperApp/BuildScripts/Linting/SwiftLint/RunSwiftLint.sh --fix --reporter xcode
                              """,
                      name: "Run SwiftLint Autocorrector"),
                 .post(script: """
@@ -82,7 +82,7 @@ let project = Project(
                                 echo "Skipping SwiftLint Analyzer for snapshot"
                                 exit 0
                               fi
-                              mise run lint
+                              ./PiperApp/BuildScripts/Linting/SwiftLint/RunSwiftLint.sh --reporter xcode
                               """,
                       name: "Run SwiftLint Analyzer")
             ],
