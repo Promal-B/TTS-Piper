@@ -174,6 +174,10 @@ extension FileManager {
             }
         }
 
+        public static func persistInstalledModels(_ models: [ModelPaths]) throws {
+            try _installed.saveOrThrow(models)
+        }
+
         /// Finds the installed entry that installing a new model would replace.
         ///
         /// When the catalog key of the voice being installed is known, it is the

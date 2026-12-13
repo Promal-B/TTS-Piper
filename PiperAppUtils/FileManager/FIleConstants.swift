@@ -5,7 +5,7 @@ import Foundation
 
 extension FileManager {
     public enum Constants {
-        private static let applicationGroupIdentifier = "group.pipertts.data"
+        private static let applicationGroupIdentifier = "group.gakk.testData"
 
         static var sharedFolder: URL? {
             return FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: Constants.applicationGroupIdentifier)

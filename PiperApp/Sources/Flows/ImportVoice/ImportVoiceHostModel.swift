@@ -167,9 +167,14 @@ class ImportVoiceHostModel: @unchecked Sendable, ObservableObject {
                 return
             }
 
-            await self.piper.install(paths: paths,
-                                     encoder: splitEncoder,
-                                     decoder: splitDecoder)
+            do {
+                try await self.piper.install(paths: paths,
+                                             encoder: splitEncoder,
+                                             decoder: splitDecoder)
+            } catch {
+                Log.error("Failed to install voice: \(error)")
+                return
+            }
             self.delegate?.modelDidChange()
             await MainActor.run { [weak self] in
                 self?.viewModel.onDismiss?()

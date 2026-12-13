@@ -16,7 +16,7 @@ import AppKit
 /// A sample recorded for another region still demos the voice in its
 /// own language, unlike the English default text.
 enum DemoText {
-    static let defaultText = "A rainbow is a meteorological phenomenon that is caused by reflection, refraction and dispersion of light in water droplets resulting in a spectrum of light appearing in the sky."
+    static let defaultText = "জীবনে সফল হতে হলে ধৈর্য, পরিশ্রম এবং আত্মবিশ্বাস থাকা খুব জরুরি। প্রতিটি দিন আমাদের সামনে নতুন কিছু শেখার এবং নিজেকে আরও ভালোভাবে গড়ে তোলার সুযোগ নিয়ে আসে। তাই ব্যর্থতায় হতাশ না হয়ে নিজের লক্ষ্যের দিকে এগিয়ে যেতে হবে। মনে রাখতে হবে, ছোট ছোট প্রচেষ্টাই একদিন বড় সাফল্যের পথ তৈরি করে।"
 
     static func text(for language: PiperAppUtils.Language) -> String? {
         guard let sampleJSONData = NSDataAsset(name: "Samples")?.data else {

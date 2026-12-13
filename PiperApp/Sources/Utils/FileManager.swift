@@ -23,30 +23,26 @@ extension FileManager {
             throw InstallError.invalidDestinationURLs
         }
 
-        do {
-            // Resolve which installed entry this download replaces, if any.
-            // The catalog key is the reliable identity: some model configs
-            // (e.g. en_GB-dii-high and en_GB-miro-high) decode to identical
-            // ModelInfo values, so config-identity matching alone would treat
-            // such voices as the same entry and uninstall each other.
-            let alreadyInstalled = FileManager.ModelPaths.duplicate(
-                forCatalogKey: catalogKey,
-                info: paths.info,
-                in: FileManager.ModelPaths.installedModels
-            )
-            if let installedPath = alreadyInstalled {
-                try uninstall(paths: installedPath)
-            }
-        } catch {
-            Log.debug("Error happened while uninstalling. Error: \(error)")
+        // Resolve which installed entry this download replaces, if any.
+        // The catalog key is the reliable identity: some model configs
+        // (e.g. en_GB-dii-high and en_GB-miro-high) decode to identical
+        // ModelInfo values, so config-identity matching alone would treat
+        // such voices as the same entry and uninstall each other.
+        let alreadyInstalled = FileManager.ModelPaths.duplicate(
+            forCatalogKey: catalogKey,
+            info: paths.info,
+            in: FileManager.ModelPaths.installedModels
+        )
+        if let installedPath = alreadyInstalled {
+            try uninstall(paths: installedPath)
         }
 
-        let fileManager = FileManager.default
-        try fileManager.createModelPathsFolder(paths: destination)
-        try fileManager.copyItem(at: paths.json, to: destination.json)
-        try fileManager.markFileAsUnprotected(at: destination.json)
-        try copyModelFiles(paths: paths, encoder: encoder, decoder: decoder, to: destination)
+        try prepareInstallFiles(paths: paths,
+                                encoder: encoder,
+                                decoder: decoder,
+                                destination: destination)
 
+        let fileManager = FileManager.default
         if let info = paths.info, info.language.code.lowercased().hasPrefix("zh") {
             if let g2pwFolder = FileManager.Constants.g2pwFolderURL,
                FileManager.Constants.g2pwFileExists(),
@@ -60,11 +56,39 @@ extension FileManager {
                 }
             }
         }
-        var installedModels = FileManager.ModelPaths.installedModels
+        try registerInstalledModel(destination, catalogKey: catalogKey)
+    }
+
+    private func prepareInstallFiles(paths: ModelPaths,
+                                     encoder: URL?,
+                                     decoder: URL?,
+                                     destination: ModelPaths) throws {
+        do {
+            try createModelPathsFolder(paths: destination)
+            try copyItem(at: paths.json, to: destination.json)
+            try markFileAsUnprotected(at: destination.json)
+            try copyModelFiles(paths: paths, encoder: encoder, decoder: decoder, to: destination)
+        } catch {
+            if let modelFolder = destination.modelFolder {
+                try? removeItem(at: modelFolder)
+            }
+            throw error
+        }
+    }
+
+    private func registerInstalledModel(_ destination: ModelPaths, catalogKey: String?) throws {
+        var installedModels = ModelPaths.installedModels
         var installedEntry = destination
         installedEntry.catalogKey = catalogKey
         installedModels.append(installedEntry)
-        FileManager.ModelPaths.installedModels = installedModels
+        do {
+            try ModelPaths.persistInstalledModels(installedModels)
+        } catch {
+            if let modelFolder = destination.modelFolder {
+                try? removeItem(at: modelFolder)
+            }
+            throw error
+        }
     }
 
     /// Copies the model side of an install: the full model when the
@@ -134,7 +158,7 @@ extension FileManager {
         installedModels.removeAll(where: { path in
             path == paths
         })
-        FileManager.ModelPaths.installedModels = installedModels
+        try FileManager.ModelPaths.persistInstalledModels(installedModels)
         let fileManager = FileManager.default
         // A splits-only voice has no file behind its model anchor, so
         // removing it must not throw and skip the json/folder cleanup.

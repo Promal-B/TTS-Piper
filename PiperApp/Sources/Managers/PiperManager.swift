@@ -125,31 +125,27 @@ class PiperManager {
     func install(paths: FileManager.ModelPaths?,
                  catalogKey: String? = nil,
                  encoder: URL? = nil,
-                 decoder: URL? = nil) async {
-        do {
-            await audioUnit.disconnect()
-            try FileManager.default.install(paths: paths,
-                                            catalogKey: catalogKey,
-                                            encoder: encoder,
-                                            decoder: decoder)
-            AVSpeechSynthesisProviderVoice.updateSpeechVoices()
-            await audioUnit.connect()
-        } catch {
-            Log.error("Error happened during installing. Error:\(error)")
-        }
+                 decoder: URL? = nil) async throws {
+        await audioUnit.disconnect()
+        try FileManager.default.install(paths: paths,
+                                        catalogKey: catalogKey,
+                                        encoder: encoder,
+                                        decoder: decoder)
+        AVSpeechSynthesisProviderVoice.updateSpeechVoices()
+        await audioUnit.connect()
     }
-    
+
     /// Installs files a catalog download produced and removes the
     /// temporary download files afterwards. For a splits-only download
     /// the paths' model is an anchor with no file behind it; its split
     /// parts sit at the derived encoder/decoder URLs and are passed
     /// through so the install stores them instead of a full model.
-    func installDownloaded(paths: FileManager.ModelPaths, catalogKey: String?) async {
+    func installDownloaded(paths: FileManager.ModelPaths, catalogKey: String?) async throws {
         let splitsOnly = !FileManager.default.fileExists(atPath: paths.model.path) && paths.hasSplitModel
-        await install(paths: paths,
-                      catalogKey: catalogKey,
-                      encoder: splitsOnly ? paths.encoder : nil,
-                      decoder: splitsOnly ? paths.decoder : nil)
+        try await install(paths: paths,
+                          catalogKey: catalogKey,
+                          encoder: splitsOnly ? paths.encoder : nil,
+                          decoder: splitsOnly ? paths.decoder : nil)
         try? FileManager.default.removeItem(at: paths.json)
         try? FileManager.default.removeItem(at: paths.model)
         if splitsOnly {

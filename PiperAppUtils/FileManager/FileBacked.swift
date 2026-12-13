@@ -28,6 +28,10 @@ struct FileBacked<Value: Codable> {
     }
 }
 
+enum FileBackedError: Swift.Error {
+    case missingURL
+}
+
 private extension FileBacked {
     func load() -> Value? {
         guard let url = urlProvider() else {
@@ -44,21 +48,31 @@ private extension FileBacked {
     }
 
     func save(_ value: Value) {
-        guard let url = urlProvider() else {
-            Log.error("Path to data file is nil. Skipping save.")
-            return
-        }
         do {
-            let data = try encoder.encode(value)
-            try data.write(to: url, options: [.atomic])
+            try saveOrThrow(value)
+        } catch {
+            Log.error("Failed to save \(Value.self): \(error)")
+        }
+    }
+}
+
+extension FileBacked {
+    func saveOrThrow(_ value: Value) throws {
+        guard let url = urlProvider() else {
+            throw FileBackedError.missingURL
+        }
+
+        let data = try encoder.encode(value)
+        try data.write(to: url, options: [.atomic])
+        do {
             var attr = try FileManager.default.attributesOfItem(atPath: url.path)
             if attr[.protectionKey] as? String != FileProtectionType.none.rawValue {
                 attr[.protectionKey] = FileProtectionType.none.rawValue
                 try FileManager.default.setAttributes(attr, ofItemAtPath: url.path)
             }
-            Log.debug("Saved \(Value.self) (\(data.count) bytes) to \(url).")
         } catch {
-            Log.error("Failed to save \(Value.self) to \(url): \(error)")
+            Log.error("Failed to make \(url) unprotected: \(error)")
         }
+        Log.debug("Saved \(Value.self) (\(data.count) bytes) to \(url).")
     }
 }

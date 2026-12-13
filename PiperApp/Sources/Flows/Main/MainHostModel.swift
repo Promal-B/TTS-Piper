@@ -293,7 +293,12 @@ class MainHostModel: @unchecked Sendable, ObservableObject {
                 return
             }
 
-            await self.piper.install(paths: paths)
+            do {
+                try await self.piper.install(paths: paths)
+            } catch {
+                Log.error("Failed to install voice: \(error)")
+                return
+            }
             self.modelDidChange()
         }
     }
